@@ -1061,9 +1061,6 @@
         "https://www.fmpc.ac.ma/category/avis-etudiants"
     ],
     "fmp_agadir": [
-        "https://fmpa.uiz.ac.ma/repartition-actualisee-des-etudiants-de-1a-medecine-liste-arretee-le-20-10-2026",
-        "https://fmpa.uiz.ac.ma/calendrier-previsionnel-annuel-cours-examens-2026-2027",
-        "https://fmpa.uiz.ac.ma/la-repartition-des-etudiants-de-la-2a-par-groupes-tp-2026-2027",
         "http://fmpa.uiz.ac.ma/category/news",
         "https://www.uiz.ac.ma",
         "https://fmpa.uiz.ac.ma/liste-des-candidats-convoques-au-concours-de-recrutement-du-corps-administratif-specialite-gestion-des-entreprises-session-29-octobre-2026",
@@ -1110,7 +1107,10 @@
         "https://fmpa.uiz.ac.ma/calendrier-des-examens-pharmacie-2026-2027-rectifie",
         "https://fmpa.uiz.ac.ma/avis-de-concours-de-recrutement-des-maitres-de-conferences-au-profit-de-la-faculte-de-medecine-et-de-pharmacie-dagadir-session-du-20-novembre-2025",
         "https://fmpa.uiz.ac.ma/avis-important-liste-dattente-3",
-        "https://fmpa.uiz.ac.ma/concours-mc"
+        "https://fmpa.uiz.ac.ma/concours-mc",
+        "https://fmpa.uiz.ac.ma/avis-aux-etudiants-de-medecine-et-de-pharmacie-retrait-des-cartes-detudiant",
+        "https://fmpa.uiz.ac.ma/calendrier-des-examens-session-normale-decembre-2026-rectifiee",
+        "https://fmpa.uiz.ac.ma/liste-des-candidats-admissibles-pour-passer-les-concours-de-recrutement-de-maitre-de-conference-civils-au-profit-de-la-faculte-de-medecine-et-de-pharmacie-dagadir-session-25-novembre-2026-et"
     ],
     "fmp_laayoune": [
         "http://fmpl.uiz.ac.ma/category/avis/",
@@ -1315,7 +1315,16 @@
         "https://www.enarabat.ac.ma?page_id=699",
         "https://www.enarabat.ac.ma?page_id=914",
         "https://www.enarabat.ac.ma?page_id=918",
-        "https://control-webpanel.com"
+        "https://control-webpanel.com",
+        "https://www.enarabat.ac.ma",
+        "https://www.enarabat.ac.ma/evenements-concours",
+        "https://www.facebook.com/ENA.Edu",
+        "https://twitter.com/PenciDesign",
+        "https://www.instagram.com/ena.rabat",
+        "https://www.linkedin.com/in/ecole-nationale-d-architecture-de-rabat-9083b9224",
+        "https://www.youtube.com/channel/UCJikNjx74dvvlPJLPbjGRMA",
+        "https://google.com",
+        "https://www.enarabat.ac.ma/actualites/nouvelle-parution-larchitecture-vernaculaire-rurale-au-maroc-un-appui-au-developpement-territorial"
     ],
     "ena_marrakech": [
         "https://www.facebook.com/enamarrakech.officiel",
@@ -1638,19 +1647,6 @@
         "https://isadac.ma/./assets/docs/procedure.pdf"
     ],
     "fsjes_agdal": [
-        "http://fsjes-agdal.um5.ac.ma/index.php/fr/node/3072",
-        "http://fsjes-agdal.um5.ac.ma/index.php/fr/node/3068",
-        "http://fsjes-agdal.um5.ac.ma/fr/node/3068",
-        "http://fsjes-agdal.um5.ac.ma/index.php/fr/node/3080",
-        "http://fsjes-agdal.um5.ac.ma/fr/node/3079",
-        "http://fsjes-agdal.um5.ac.ma/avis-etudiant",
-        "http://fsjes-agdal.um5.ac.ma/index.php/fr/node/3079",
-        "http://fsjes-agdal.um5.ac.ma/fr/node/3080",
-        "http://fsjes-agdal.um5.ac.ma/index.php/fr/node/3084",
-        "http://fsjes-agdal.um5.ac.ma/fr/node/3084",
-        "http://fsjes-agdal.um5.ac.ma/index.php/fr/node/3088",
-        "http://fsjes-agdal.um5.ac.ma/index.php/fr/node/3087",
-        "http://fsjes-agdal.um5.ac.ma/fr/node/3088",
         "https://www.facebook.com/FSJESAGDAL.ma",
         "http://fsjes-agdal.um5.ac.ma/index.php/fr/node/3093",
         "http://fsjes-agdal.um5.ac.ma/index.php/fr/node/3094",
@@ -1687,11 +1683,22 @@
         "http://fsjes-agdal.um5.ac.ma/index.php/fr/node/3123",
         "http://fsjes-agdal.um5.ac.ma/index.php/fr/avis-master",
         "http://fsjes-agdal.um5.ac.ma/fr/node/3127",
-        "http://fsjes-agdal.um5.ac.ma/fr/node/3126"
+        "http://fsjes-agdal.um5.ac.ma/fr/node/3126",
+        "http://fsjes-agdal.um5.ac.ma",
+        "http://fsjes-agdal.um5.ac.ma/actualites",
+        "http://fsjes-agdal.um5.ac.ma/node/159",
+        "http://fsjes-agdal.um5.ac.ma/sites/default/files/avis/2026-11/LES%20LISTES%20S1%20TAF%202026-2027.pdf",
+        "http://fsjes-agdal.um5.ac.ma/node/160",
+        "http://fsjes-agdal.um5.ac.ma/sites/default/files/avis/2026-11/S1.pdf",
+        "http://fsjes-agdal.um5.ac.ma/node/161",
+        "http://fsjes-agdal.um5.ac.ma/sites/default/files/avis/2026-11/Annonce%20doublons%20MAJ%20.pdf",
+        "http://fsjes-agdal.um5.ac.ma/node/162",
+        "http://fsjes-agdal.um5.ac.ma/node/163",
+        "http://fsjes-agdal.um5.ac.ma/avis-licence",
+        "http://fsjes-agdal.um5.ac.ma/node/169",
+        "http://fsjes-agdal.um5.ac.ma/node/170"
     ],
     "fsjes_souissi": [
-        "https://www.youtube.com/@FSJESSouissi1",
-        "http://fsjes-souissi.um5.ac.ma",
         "http://fsjes-souissi.um5.ac.ma/node/499",
         "http://fsjes-souissi.um5.ac.ma/index%2ephp/node/499",
         "http://fsjes-souissi.um5.ac.ma/index%2ephp/node/489",
@@ -1739,7 +1746,9 @@
         "http://fsjes-souissi.um5.ac.ma/node/426",
         "http://fsjes-souissi.um5.ac.ma/node/434",
         "http://fsjes-souissi.um5.ac.ma/node/212",
-        "https://fsjes-souissi.um5.ac.ma/sites/default/files/2026-11/Le%20Catalogue%20acad%C3%A9mique%20et%20scientifique%202026-2027%20-%20FSJES.pdf"
+        "https://fsjes-souissi.um5.ac.ma/sites/default/files/2026-11/Le%20Catalogue%20acad%C3%A9mique%20et%20scientifique%202026-2027%20-%20FSJES.pdf",
+        "http://fsjes-souissi.um5.ac.ma/node/485",
+        "http://fsjes-souissi.um5.ac.ma/node/483"
     ],
     "fsjes_sale": [
         "http://fsjes-sale.um5.ac.ma/index.php/node/746",
@@ -1952,16 +1961,6 @@
         "https://www.flsh-agadir.ac.ma?p=36972"
     ],
     "fp_ouarzazate": [
-        "http://fpo.uiz.ac.ma",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IjFPYzQ0TE9Fd0ZadHRSdzF3MzlFQXc9PSIsInZhbHVlIjoiZEtabUZRcnBEN0x4RlA0RllCQzZ6dz09IiwibWFjIjoiMDgzNWYxNGFlYTRhYmJiZWQzMzU1ODM2ZDJlMTJhOGRlNzRhMmFmODhiNzBjNmI2MzY2NzlhYTE4MzE5YmUzZCIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IkdCYTB2NEN6T1Q3NVEreXN2R2dpQWc9PSIsInZhbHVlIjoiK0JpbVhucWlud1FhdG9CY3NEMVE5Zz09IiwibWFjIjoiOTRkODcwNGVjYmUzMjJmYzQxZjVjZjJjYjdkMjBjOGNhMjdlOGUxMTZkNWQyNGY5YzdkYzhhZGMxMGJjODBhZCIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ii9ROHBhMDBsNHJDSlhlZ3dYdmJKd1E9PSIsInZhbHVlIjoic3llMTNabGcxd0R3dk1hM1UwRkdIUT09IiwibWFjIjoiY2FiNDdmMmY1MGM0YTJmYWM2NjI3ZTkyMjMyMDA4Yzg0Mjc0MzJmZmE2MWFjNDk1MDJjYmU5MGZjMmI2NTY0YiIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlNGamc4MVMrK1BhSEVaUDNtbEhtZGc9PSIsInZhbHVlIjoieEJzQkEydU5VY3M4TW9ONkNEVjludz09IiwibWFjIjoiMmY5NmNhMWE1OTcyNjZjN2Y5NWU3YjIzNDlmZjZiZjAxYzIyNGEzYTY4M2I1ZDkwYWI2NTBhOGYyYmMwYzBkOSIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlhtY01DdFBRL3grTjNGdmcrbG1kWVE9PSIsInZhbHVlIjoiNE9LYkk0dk1IbjVnU21zT1I4YjRqUT09IiwibWFjIjoiNTYwZTQ3NjFiZWYzMmM5NTIzMGVmODM5YzlhMDY4ZmIxNDg2ZjRlNWJmYTg2MWY0YzA4MTJkY2RkYjkxZDZiZCIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImpOME5CUFBRL1c0clFkSS9UVFgxWXc9PSIsInZhbHVlIjoiU09xeVR3U2FtVWhCR0d1LzR4L3hyQT09IiwibWFjIjoiNzRiMjY1NzllN2U4MGU4MDZhNDM0NjUzZjFiMjk5NGIwODNiYzVjODYyMGFiMTZlZTViNTI3YzUzOTU3OTA0ZiIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IjV3aFFFRFlndTlHUmNWNGpIWm5FOHc9PSIsInZhbHVlIjoiem8veXk5U292VlpYeXprZHpqVGxpUT09IiwibWFjIjoiMmMwOTBhM2EyM2FlNDI3MDA5NmJkNmI1ZDg5NGNmOWUxYzEwYzljMTQzNGE1MTMzMzJhMGU2OTMxOTJjN2UwMCIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InlxdHBlQzFqMmdUcnRVTlAwbE5TYUE9PSIsInZhbHVlIjoiWmE3WDNuT3ljdGhqS0FkSG0vNVhLZz09IiwibWFjIjoiZjBkZGJkYTUzZGMyODYzZWNkNDNkYjEyNmYwYzUyYmUyOGJhZTM2N2E5MzhjOTk0ZjhiNzgwOTBkOTEzMDlhYiIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InlnZ2xaVDlvcWdXMnB1bGRLQkxiVmc9PSIsInZhbHVlIjoiNEdDS2llcU9KOXNqdURLckpQV3VVdz09IiwibWFjIjoiNGYxNmJjOGE2MTkyYWViZTI0YzI4ZWRkNTY4Y2FjZTZiZDBkYTJjN2IxOWQyNjg5ODkzMjFkMDk5YThiOWY0OSIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/files/cadre-tpA.pdf",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Im53RGdsNUs2UncxRlB2WmpKWktqc0E9PSIsInZhbHVlIjoiVTBtbGpERXJyckxZTDE0b2hGbU9KQT09IiwibWFjIjoiN2EzOGQwY2JmZDYxN2JhNTc3NDhiMjY1OWU5Y2FkOTNmZTk5MDUyNzgxMmU1MDQ3MzE3YTRkMzVlNDcwZjE5NyIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ilo5RSs5cHBFbkFheUx2a0VKNS82QXc9PSIsInZhbHVlIjoicHhFSWZyL1FHNENoRVBUQjVnNllVQT09IiwibWFjIjoiZWUyNjE0ODg1MGI1Y2M0M2IwMDgwNzA4MzZjN2FhNzc0NWZhMGM4OTgzYjI0MTFkYmM4NmMzZGY5MTc0OGNkNSIsInRhZyI6IiJ9",
@@ -2001,7 +2000,17 @@
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImV3ZkRQd296SjRLc2p5OVhjZ1R3OFE9PSIsInZhbHVlIjoiNUxFWTZRQXRqamJtZVRzZnovWDYrUT09IiwibWFjIjoiMjM5MzAxN2RhMThhODBkYzMwZmU4YzM2YWU4NzVkNDhlNGFmMmZkYTY1ZDFmZTczZTA1YTVkYzM5NmQ1OGEyNSIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InJFR3diOG56VjV1MFhNK3YrZlVOakE9PSIsInZhbHVlIjoiL1lBTDl5TERKZHJEaHhlRmVjWGVqZz09IiwibWFjIjoiNDY2ODg3ZGI1ODZjZjAxZWZjM2E2N2VkMWM4OTljYzk1M2MyMTc2NWExZWI4MmU4ZWZiMzljZWQ1YzIwOTc3ZiIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Im9QVkVkSUN0RUpPcXNxRE5KbTFQZ3c9PSIsInZhbHVlIjoiK2NPdmlUaFBzNExTVTRJekxaTDMxdz09IiwibWFjIjoiZGJiNjkzMWE0YzQ3YThlZjE3YjBkNTBlZWMyMTg0NWExZjlhYjUyODNkNDNjZGUwMGFmOThmMWYyNTMxNjE3ZiIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IiszUXY4L0dONHMwQUxNU0RHOTd1Vmc9PSIsInZhbHVlIjoicGxPWFZ1cG1YS3NDOTljWFlIS3lMUT09IiwibWFjIjoiOThmMzNhMjA0YzAyYzJiMDY5ZThiMWFjOWU3ZmRjMjVhZTUzYmRmZjViMmYzNzVlMGE2MzRmNzk5MWNiYTBhNCIsInRhZyI6IiJ9"
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IiszUXY4L0dONHMwQUxNU0RHOTd1Vmc9PSIsInZhbHVlIjoicGxPWFZ1cG1YS3NDOTljWFlIS3lMUT09IiwibWFjIjoiOThmMzNhMjA0YzAyYzJiMDY5ZThiMWFjOWU3ZmRjMjVhZTUzYmRmZjViMmYzNzVlMGE2MzRmNzk5MWNiYTBhNCIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImhCOVdZU2daSCtTYXJ3c1FERzVYVGc9PSIsInZhbHVlIjoiN1hxVkVSTFpkcHRrQjBySlRQb0RKUT09IiwibWFjIjoiOTM3N2UwNGEyNWU2Nzk3OWI2ZWJkYzdhNWE1ODQ1YTE5YjIwOTA2YzJhYTA1Y2I5ZGY0NmE1Y2RlMWJjNDIwNCIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImZOUVNRbFFOVW1Xb2g1eGVQSzA1ZkE9PSIsInZhbHVlIjoiSWdYRDI3blQ5N1V5bjhlWm1OZThpdz09IiwibWFjIjoiMWU5ZDBkNjJjMTg4ZWIxNTAwZjMxYmZkMGM1MjAxMTI2YWVhMzExOWQzNTJlNDBiOTU2NzkxODk4NmRiNGQ0YiIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImVDU09jcWN6c2RXdmdFVXdGTlppVlE9PSIsInZhbHVlIjoiMXprMy9LREYxM1ZDUERWRUE3WnBhUT09IiwibWFjIjoiYjdlY2JmZDkxOTY0ZGNlMWQ5MWU2NDc4MDNlMGRhMGQzN2E0NWI1MGJkYTJmMjE5M2E0YTEyODMxNWI5MTdiNSIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IjkxbS9WUnBXLzBpQUVwMk5qaEJ2dVE9PSIsInZhbHVlIjoic2xyR1ZEM0NFY3QxMGNwSGMxdTRZUT09IiwibWFjIjoiOTUxZjM4NjFiMTE5NzdmNGQyZDY5MGY4ODM2YjcyODJhYTVkMzRlYzFjZGU4ZDhlZDk2NzhhMWE0YTA2NzRkNSIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IjhCcjhmRnhlWm1rTXBtd2pQVk81RXc9PSIsInZhbHVlIjoiaXFHWCs0SW5SKzhDeWhXMUxSeS8zZz09IiwibWFjIjoiZWE0MGIzM2UwYzBhY2VmMTBhMjk0ZmU0ZDNiNzMwODlmNjg4NjllYzc3YzVjM2U3MWMyNTgzMzU1NzQ1ZTNjMiIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImplQmRYZzJTSXlCT2hISFVEbzdaQXc9PSIsInZhbHVlIjoiNWdOVVE4Vko3cEx6dHY5Ny9CS1p3Zz09IiwibWFjIjoiNTZiZTMyYTllMjllNTMxOTIzOTUxYjE2NGEwYWQzMDBmZWM4ZWM1MDM5MjM2YjQwZjg5N2ZkNWRjMTJjYTI0NSIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ikk4TjZzU3RyZENHU1dJMVdWR3lCTVE9PSIsInZhbHVlIjoidlFORUIrdTV6MUFDVjAvcWJXN3lqUT09IiwibWFjIjoiZDQyM2NhYWNhYTM4ZjE2ZDk4OGZhMzE0ZWUxYTBiZWU5NDQyOGNjNDZiNzJjYjY2Y2I3YTE3YWMwZjk0MGQ0OSIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImExd0hodktjdEhWc2tlMjN1TDAwL1E9PSIsInZhbHVlIjoiREZlZEs0OHovVENZR1c0Z3pEL3V6Zz09IiwibWFjIjoiZGZhYjc0NGNkMzlhMDhlYTU0YzI0MjE4Y2E1NWQxNzhjYjIxZDY5MjRiZWM0Nzk4N2Q4NDYxNjM1YjA3MTQ0ZSIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IkVvZkZPMVBBOFlIMmZoZGVyT2FGQ2c9PSIsInZhbHVlIjoiUGpWU05pbi9HaGNZSzJPZDJVTzNKdz09IiwibWFjIjoiNjE1NjBmOTdkZWE1YTA2ODg3NDdjYmYwN2I1ZDJlZTBhOGExNzNjZmEyY2VmMTlmNWQyMzRhNTY2MTYwZmFhZiIsInRhZyI6IiJ9"
     ],
     "fs_marrakech": [
         "https://www.uca.ma/fssm/fr",
@@ -2723,7 +2732,8 @@
         "https://www.enim.ac.ma/liste-des-retenus-pour-la-2eme-session-du-concours-ecrits-du-master-hvedd-formation-initiale",
         "https://www.enim.ac.ma/event/seminaire-scientifique-contribution-de-lintelligence-artificielle-aux-performrnces-de-lindustrie-5-0",
         "https://www.enim.ac.ma/liste-des-candidats-retenus-pour-participer-au-concours-de-recrutement-dun-technicien-3eme-grade-specialite-genie-chimique-genie-energetique-sciences-de-la-matiere-chimie-genie-des-procedes",
-        "https://www.enim.ac.ma/%d8%a5%d8%b9%d9%84%d8%a7%d9%86-%d8%b9%d9%86-%d8%aa%d9%86%d8%b8%d9%8a%d9%85-%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d8%aa%d9%88%d8%b8%d9%8a%d9%81-%d8%aa%d9%82%d9%86%d9%8a-%d9%88%d8%a7%d8%ad%d8%af-1"
+        "https://www.enim.ac.ma/%d8%a5%d8%b9%d9%84%d8%a7%d9%86-%d8%b9%d9%86-%d8%aa%d9%86%d8%b8%d9%8a%d9%85-%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d8%aa%d9%88%d8%b8%d9%8a%d9%81-%d8%aa%d9%82%d9%86%d9%8a-%d9%88%d8%a7%d8%ad%d8%af-1",
+        "https://www.enim.ac.ma/event/digital-transformation-optimization-and-differential-games"
     ],
     "enfi_sale": [
         "https://enfi.ac.ma/wp-content/uploads/2019/09/Brochure-ENFI-SALE-Arabe-min.pdf",
@@ -2902,8 +2912,6 @@
         "https://www.univh2c.ma/fr/actualite/appel-candidatures-erasmus-volet-mobilite-universite-cadiz"
     ],
     "univ_cadi_ayyad": [
-        "https://www.uca.ma/fr/concours/liste-des-candidats-convoques-a-lepreuve-ecrite-des-concours-de-recrutement-session-du-18102026",
-        "https://www.facebook.com/UCAInfos",
         "https://www.instagram.com/universite_cadi_ayyad",
         "https://www.uca.ma/fr/news/m-azzeddine-el-midaoui-reconduit-a-la-tete-du-ministere-de-lenseignement-superieur-de-la-recherche-scientifique-et-de-linnovation",
         "https://www.uca.ma/fr/news/programmation-previsionnelle-du-2eme-tour-de-recrutement-des-nouveaux-doctorants",
@@ -2951,7 +2959,9 @@
         "https://www.uca.ma/fr/distinctions/luniversite-cadi-ayyad-se-hisse-a-la-1ere-place-au-maroc-et-confirme-son-engagement-en-faveur-du-developpement-durable",
         "https://www.uca.ma/fr/news/luniversite-cadi-ayyad-explore-de-nouvelles-perspectives-de-cooperation-avec-la-prague-university-of-economics-and-business",
         "https://www.uca.ma/fr/distinctions/the-interdisciplinary-science-rankings-2027-luniversite-cadi-ayyad-consolide-son-positionnement-international-en-science-interdisciplinaire",
-        "https://www.uca.ma/fr/news/cop31-luniversite-cadi-ayyad-presente-le-projet-toumali-au-pavillon-maroc"
+        "https://www.uca.ma/fr/news/cop31-luniversite-cadi-ayyad-presente-le-projet-toumali-au-pavillon-maroc",
+        "https://www.uca.ma/fr/news/luniversite-cadi-ayyad-et-luniversite-nationale-du-costa-rica-renforcent-leur-cooperation-academique",
+        "https://www.uca.ma/fr/mobilites/appel-a-candidature-bourses-erasmus-2026-2027-2"
     ],
     "univ_ucd": [
         "https://www.youtube.com/channel/UCNTbX8mEanI3hb-IfKbx_6w",
@@ -3465,7 +3475,8 @@
         "https://www.9rayti.com/actualite/resultats-pisa-2025-les-performances-des-eleves-marocains-en-baisse",
         "https://www.9rayti.com/actualite/la-faculte-de-medecine-de-kenitra-ouvre-officiellement-ses-portes",
         "https://www.9rayti.com/actualite/rabat-la-princesse-lalla-asmaa-inaugure-une-universite-inclusive-pour-sourds-et-entendants",
-        "https://www.9rayti.com/actualite/gouvernement-mansouri-benabdallah-prend-leducation-nationale-el-midaoui-garde-lenseignement-superieur"
+        "https://www.9rayti.com/actualite/gouvernement-mansouri-benabdallah-prend-leducation-nationale-el-midaoui-garde-lenseignement-superieur",
+        "https://www.9rayti.com/actualite/isga-et-artcom-sup-gardent-leurs-palmes-au-classement-eduniversal-2026"
     ],
     "supmaroc": [
         "https://www.supmaroc.com/resultats-definitifs-ensa-beni-mellal-1ere-cycle-ingenieurs-2026-2027-2",
@@ -3904,10 +3915,10 @@
         "https://encgt.uae.ac.ma/concours-dacces-au-cycle-master-affichage-des-listes-dattente-4-temps-normal-annee-universitaire-2026-2027",
         "https://encgt.uae.ac.ma/avis-aux-etudiants-nouvellement-inscrits-en-master-annee-universitaire-2026-2027",
         "https://encgt.uae.ac.ma/avis-aux-nouveaux-etudiants-demande-et-retrait-de-la-carte-detudiant-annee-universitaire-2026-2027",
-        "https://encgt.uae.ac.ma/lancement-de-la-plateforme-nationale-du-cnde-des-ressources-pedagogiques-numeriques-accessibles-gratuitement"
+        "https://encgt.uae.ac.ma/lancement-de-la-plateforme-nationale-du-cnde-des-ressources-pedagogiques-numeriques-accessibles-gratuitement",
+        "https://encgt.uae.ac.ma/avis-des-resultats-de-lentretien-relatif-a-la-mobilite-doctorale-a-luniversite-de-sannio-appel-n-2-annee-universitaire-2026-2027"
     ],
     "univ_ump": [
-        "https://www.ump.ma/fr/actualite",
         "https://www.ump.ma/fr/notes/bourse-de-mobilite-erasmus-avec-luniversite-degli-studi-di-milano-italie-2",
         "https://www.ump.ma/fr/notes/12e-edition-du-concours-francophone-international-ma-these-en-180-secondes-edition-2026",
         "https://www.ump.ma/storage/images/1/Gallery/5e3d35c241387.jpg",
@@ -3956,6 +3967,7 @@
         "https://www.ump.ma/fr/concours-de-recrutement",
         "https://www.ump.ma/fr",
         "https://www.ump.ma/fr/actualite/anglais-layh-almtrshhyn-almdaaoyn-lagtyaz-akhtbar-almrhl-althany-alkhas-bmbara-altothyf-fy-atar-astath-mhadr-aldrg-a-almdrs-alotny-alaalya-llsnaaa-alghthayy-o-albyotknologya-bbrkan-tkhss",
-        "https://www.ump.ma/fr/actualite/lfayd-kly-aalom-almgtmaa-brkan-anglais-layh-almtrshhyn-almdaaoyn-lagtyaz-akhtbar-almrhl-althany-alkhas-bmbara-altothyf-fy-atar-astath-mhadr-aldrg-a-tkhss"
+        "https://www.ump.ma/fr/actualite/lfayd-kly-aalom-almgtmaa-brkan-anglais-layh-almtrshhyn-almdaaoyn-lagtyaz-akhtbar-almrhl-althany-alkhas-bmbara-altothyf-fy-atar-astath-mhadr-aldrg-a-tkhss",
+        "https://www.ump.ma/fr/actualite/genie-des-procedes-layh-almtrshhyn-almdaaoyn-lagtyaz-akhtbar-almrhl-althany-alkhas-bmbara-altothyf-fy-atar-astath-mhadr-aldrg-a-almdrs-alotny-alaalya-llsnaaa-alghthayy-o-albyotknologya-bbrkan-tkhss"
     ]
 }
