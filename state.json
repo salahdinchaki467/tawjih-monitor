@@ -313,7 +313,8 @@
         "https://ped.uit.ac.ma",
         "https://encg.uit.ac.ma/avis-de-soutenance-dune-these-de-doctorat-11",
         "https://encg.uit.ac.ma/avis-aux-etudiants-34",
-        "https://encg.uit.ac.ma/avis-de-soutenance-dune-these-de-doctorat-12"
+        "https://encg.uit.ac.ma/avis-de-soutenance-dune-these-de-doctorat-12",
+        "https://encg.uit.ac.ma/avis-de-soutenance-dune-these-de-doctorat-13"
     ],
     "encg_meknes": [
         "https://e-concours.umi.ac.ma/",
@@ -382,8 +383,6 @@
         "http://www.fstm.ac.ma/recherche/events/2026/DFT26/DFT26.php"
     ],
     "fst_settat": [
-        "https://www.fsts.ac.ma/index.php/actualites/important-ouverture-de-la-plateforme-nationale-dadmission-des-bacheliers-aux-facultes-des-sciences-et-techniques-fst",
-        "https://www.fsts.ac.ma/index.php/actualites/important-appel-a-candidature-pour-lacces-au-master-en-sciences-et-techniques-mathematiques-et-technologies-emergentes",
         "https://www.fsts.ac.ma/index.php/actualites",
         "https://www.fsts.ac.ma/actualites/important-resultats-de-preselection-pour-passer-le-concours-ecrit-dacces-au-master-en-sciences-et-techniques-mathematiques-et-technologies-emergentes-date-du-concours-mardi-08-septembre-2026-a-10h00",
         "https://www.fsts.ac.ma/actualites/important-inscription-des-bacheliers-admis-a-la-fst-de-settat-2eme-iteration",
@@ -431,7 +430,9 @@
         "https://www.fsts.ac.ma/actualites/avis-aux-candidats-admis-au-cycle-doctoral-formation-doctorale-sciences-et-techniques-annee-universitaire-2026-2027",
         "https://www.fsts.ac.ma/actualites/layh-almtrshhyn-almkbolyn-lagtyaz-almrhl-alaol-alkhas-bmbara-altothyf-fy-atar-tkny-mn-aldrg-althalth",
         "https://www.fsts.ac.ma/actualites/forum-fsts-entreprises-sous-le-theme-lindustrie-chimique-catalyseur-de-la-souverainete-et-du-made-in-morocco",
-        "https://www.fsts.ac.ma/actualites/3-edition-de-limi-network-day-les-laureats-du-master-imi-a-la-rencontre-des-etudiants"
+        "https://www.fsts.ac.ma/actualites/3-edition-de-limi-network-day-les-laureats-du-master-imi-a-la-rencontre-des-etudiants",
+        "https://www.fsts.ac.ma/actualites/layh-almtrshhyn-almdaaoyn-lagtyaz-almrhl-althany-alkhas-lmbara-altothyf-fy-atar-tkny-mn-aldrg-althalth-tkhss-maalomyat",
+        "https://www.fsts.ac.ma/actualites/formations-en-temps-amenage-3-eme-appel"
     ],
     "fst_marrakech": [
         "https://www.fstg-marrakech.ac.ma/fichiers/SKILLUP-V1.pdf",
@@ -904,7 +905,6 @@
         "https://um5sma-my.sharepoint.com/:b:/g/personal/communication-</body></html>"
     ],
     "ens_rabat": [
-        "http://ens.um5.ac.ma/affiche-annonce-42",
         "https://ens.um5.ac.ma/sites/default/files/listes%2020262027/Convocation_entretien_oral_-_Espace_1V6.pdf",
         "https://ens.um5.ac.ma/sites/default/files/listes%2020262027/list_amz.pdf",
         "http://ens.um5.ac.ma/affiche-annonce-44",
@@ -953,7 +953,8 @@
         "http://ens.um5.ac.ma/actualites",
         "http://ens.um5.ac.ma?categorie=30",
         "http://ens.um5.ac.ma?categorie=31",
-        "http://ens.um5.ac.ma?categorie=29"
+        "http://ens.um5.ac.ma?categorie=29",
+        "http://ens.um5.ac.ma"
     ],
     "ens_marrakech": [],
     "fmp_rabat": [
@@ -1009,7 +1010,6 @@
         "https://www.um5.ac.ma/um5"
     ],
     "fmp_casablanca": [
-        "https://www.fmpc.ac.ma/avis-dinscription-en-1ere-annee-de-pharmacie-au-titre-de-lannee-universitaire-2026-2027-iteration-5",
         "https://www.fmpc.ac.ma/4eme-annee-pharmacie-liste-des-groupes-de-tp-module-chimie-therapeutique-ii-2026-2027",
         "https://www.fmpc.ac.ma/liste-des-candidats-convoques-a-lexamen-oral-du-concours-de-recrutement-dun-administrateur-de-2%e1%b5%89-grade-en-audit-et-controle-de-gestion-session-du-11-octobre-2026",
         "https://www.fmpc.ac.ma/liste-des-candidats-convoques-a-lexamen-oral-du-concours-de-recrutement-dun-technicien-de-3%e1%b5%89-grade-en-gestion-des-entreprises-session-du-11-octobre-2026",
@@ -1058,13 +1058,10 @@
         "https://www.fmpc.ac.ma/1%ca%b3%e1%b5%89-annee-pharmacie-planning-modifie-des-tp-de-biologie-cellulaire-et-listes-actualisees-de-repartition-des-etudiants-par-groupes",
         "https://www.fmpc.ac.ma/1%ca%b3%e1%b5%89-annee-medecine-planning-modifie-des-seances-de-rattrapage-des-tp-de-biologie-cellulaire",
         "https://www.fmpc.ac.ma/calendrier-des-examens-cliniques-session-du-decembre-2026",
-        "https://www.fmpc.ac.ma/category/avis-etudiants"
+        "https://www.fmpc.ac.ma/category/avis-etudiants",
+        "https://www.fmpc.ac.ma/liste-des-candidats-autorises-a-passer-le-concours-de-recrutement-de-maitres-de-conferences-au-profit-de-la-faculte-de-medecine-et-de-pharmacie-de-beni-mellal-session-du-10-decembre-2026"
     ],
     "fmp_agadir": [
-        "http://fmpa.uiz.ac.ma/category/news",
-        "https://www.uiz.ac.ma",
-        "https://fmpa.uiz.ac.ma/liste-des-candidats-convoques-au-concours-de-recrutement-du-corps-administratif-specialite-gestion-des-entreprises-session-29-octobre-2026",
-        "https://fmpa.uiz.ac.ma/%d8%a8%d9%84%d8%a7%d8%ba-%d8%aa%d9%88%d8%b6%d9%8a%d8%ad%d9%8a",
         "https://fmpa.uiz.ac.ma/concours-de-recrutement-des-maitres-de-conferences-au-profit-de-la-faculte-de-medecine-et-de-pharmacie-dagadir",
         "https://fmpa.uiz.ac.ma/stages-dexternat-5eme-annee-2026-2027-2eme-periode",
         "https://fmpa.uiz.ac.ma/stages-dexternat-4eme-annee-2026-2027-2eme-periode",
@@ -1110,7 +1107,11 @@
         "https://fmpa.uiz.ac.ma/concours-mc",
         "https://fmpa.uiz.ac.ma/avis-aux-etudiants-de-medecine-et-de-pharmacie-retrait-des-cartes-detudiant",
         "https://fmpa.uiz.ac.ma/calendrier-des-examens-session-normale-decembre-2026-rectifiee",
-        "https://fmpa.uiz.ac.ma/liste-des-candidats-admissibles-pour-passer-les-concours-de-recrutement-de-maitre-de-conference-civils-au-profit-de-la-faculte-de-medecine-et-de-pharmacie-dagadir-session-25-novembre-2026-et"
+        "https://fmpa.uiz.ac.ma/liste-des-candidats-admissibles-pour-passer-les-concours-de-recrutement-de-maitre-de-conference-civils-au-profit-de-la-faculte-de-medecine-et-de-pharmacie-dagadir-session-25-novembre-2026-et",
+        "https://fmpa.uiz.ac.ma/liste-des-etudiants-pour-le-passage-des-examens-cliniques-gynecologie-session-novembre-2026",
+        "https://fmpa.uiz.ac.ma/liste-des-etudiants-pour-le-passage-des-examens-cliniques-chirurgie-session-novembre-2026",
+        "https://fmpa.uiz.ac.ma/avis-aux-etudiants-de-7-eme-annee-pour-laffectation-au-stage-interne",
+        "https://fmpa.uiz.ac.ma/avis-aux-candidats-admis-au-concours-de-residanat-session-du-16-novembre-2026"
     ],
     "fmp_laayoune": [
         "http://fmpl.uiz.ac.ma/category/avis/",
@@ -1962,16 +1963,6 @@
         "https://www.flsh-agadir.ac.ma?p=36972"
     ],
     "fp_ouarzazate": [
-        "https://fpo.uiz.ac.ma/Avis-doctorat",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlJ6aVducld1NXY1NWN2eTJYMlFCMmc9PSIsInZhbHVlIjoiMnk2R2dBLzBDZ3paeXhHaWR6eTRhZz09IiwibWFjIjoiMjg0OGMwNDA1ZjRmNjU3NjRkODczM2ZmN2ZhODI4OWFhY2M4NWNlNWMxZDM3OTZjOGQ3NDA5ZDgzZGE5NGVjMyIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlJmdlVCQUNSajJmT3JXazVocUpWSUE9PSIsInZhbHVlIjoiQnhnam1CRVYzZWw1OGs5akw4U1ZwZz09IiwibWFjIjoiZjUzOWNjODVkM2Q0ZmFkMDkzYWZmOTNjZGUzM2I5NTBlZWU3ZTlmOTMxZjNmZmE2ZDNiYTljYjQyNWQ1NzgyMiIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImozSlJNeVpNT05LaVNYYUo1VENkd3c9PSIsInZhbHVlIjoiQlpnUFp0alVlVXlZZWhGdWJMU1Uzdz09IiwibWFjIjoiYWU1NjEwZjNhMGI0NmE2MTA1ZTY4ZTg4ODcxMzM3ZTM0MTllYjgyZDI5MmEwZTBlYmRiYjRjNjQ2ODM5NmE5MiIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImJVdWJhT3BTb3R2VXE1YmFXT0U0dUE9PSIsInZhbHVlIjoiRFQ2ZnFlaG5lMFNRMVMxWGJCZm5aUT09IiwibWFjIjoiYmM4NmY3ZmIzZTc4YTk3NDc5ODJjOGVmZWFhYTYxY2UwODZmZDdiNzg1M2EzY2EyNDI0ZmVhN2ZlNzFjN2IyNCIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InJQNUpkd3RSWk1KTUE4OHNyY3RaUVE9PSIsInZhbHVlIjoicmVSOENsL2RFRkNVNzJQOFpIMm01dz09IiwibWFjIjoiNDUxOTRiMTVhM2ZmOTRjMWRkNGZmNDBlMDYxOTFhYWFhMzE3MGIzZTY2YzlmMWJlZWZmNDc1ODU1ZWJkOTVkMSIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IituWEVtYnAwZnJwTFBwQkpLbFM2QVE9PSIsInZhbHVlIjoidnYvZnJMYk5wMnp0SDdKeWo2L1hZUT09IiwibWFjIjoiMDgxNGRmMGVhYzNhNzExZmQ4YzFkNjcxZDM5MzJjZWIyNjZjNmEyZDlkODczMDRiNzU3YTZjYmQzYjkyZGNkOCIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IjlwM2NQSTJzRnJsWkFqNWFUcDR6REE9PSIsInZhbHVlIjoickdnY29xT0Q2UDNxdXpsd2FPby8vUT09IiwibWFjIjoiNmFlZDZlZWMxM2E5OTM0YzJiNjk2MGRmNjdlNzVmZTYyN2E0YzAxZjk2ZDFiZWNmYTNlN2NiMmFiMmEyYWMwMCIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImlERHQreGx2dkFLVFpBQlcxc1RnQVE9PSIsInZhbHVlIjoiZFA3Zk5KMXA4VnNVZnE4QmlzUFFrdz09IiwibWFjIjoiODE4YjM4NDZjMjVhNjU0MjQ5NGQyODhmYTAxNWQ4ODIxM2I3Y2VhMjNiZDkyMGQ3NzVmZGFlNmFmZjZkNjQ2OSIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Im1OUFpnTmc2dUxyaERLMnZ2Ri9SSmc9PSIsInZhbHVlIjoiOTREUUlPQ2NPVUdkUmhNU0k2QUFGdz09IiwibWFjIjoiMjZiYTYxYzljZGI3NmE1NTkyZGQ2ZmYxMTk3Yzc2ZTZmMzM0YTQyMmRiODdkNWQwMzJiMjI5ZDgyMzgyYTViMiIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/GE26/login.php",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InFYczJ1MlBoZ2RNMFhsNmt1NWh3NWc9PSIsInZhbHVlIjoidmw2MXpqYjcrRHo2K3l2ajdBL1duUT09IiwibWFjIjoiNWFkZGExY2ExZTEzNDY5ZDVkYjVjMDEzNDRhYjc4NjE5MjkxMTI2ODU2ZmQ5MWZlYjc0MWU5MzNjYmIyMWU2MyIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IktGd3NwUCs3WHg2akpRazBNeU02UWc9PSIsInZhbHVlIjoiTS92dmt0aHdVZjBJUjFFL3UxelZhQT09IiwibWFjIjoiMTMwZTZlMGZhMjUxMjM1MzRkMDc2OGRmMWYwMzljODExZmM2MWU0YTBmODJmZTYyM2QyOTBmMjg5YTQ2NDM2OSIsInRhZyI6IiJ9",
@@ -2011,7 +2002,17 @@
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IjRpbmpPeEh0M3FYZVhFQ2dIallrQlE9PSIsInZhbHVlIjoiSWpEbUpwQStLZWVKMlh0YkNkTXBsZz09IiwibWFjIjoiMWEyYmJjNTJmNzUxZTVlODQ3YzNkYzVjNjM0MDY1ZWIxYWM0MGJmNGFmZjJmMTQyNGM3ZmUzYjY2NzRiMmY5ZCIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImlLeFRnODZxdnNkV3BPckpIb0Vmc0E9PSIsInZhbHVlIjoiSGExOTNOTVVaRHBtTyt2SmlmYklGZz09IiwibWFjIjoiNjI3ZmVhM2ViMTczZTM3MjE0M2M5NTk1NTU4MGQyZWEyMmNkNThkNWQ3NjM3NzMwNzI1MTJkZTA4Y2E5YTg5YSIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IkM5U09FSFJ1MWVySmExaGw1NTVjRWc9PSIsInZhbHVlIjoiT0lRVjQ5VUNLR0xObmNNVndBRUxzZz09IiwibWFjIjoiZjM0MDFmYjE5Yzc5MTcyY2E0MGExNjU4NzVjOTEzYjNhNjUxNmNlNzYzM2RiNTI1MDIxODI2ODNiYjFjYWQzZSIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InA3R2NjdlBic2dad1E2TnJlZDVpWlE9PSIsInZhbHVlIjoiai9Nd1RZSlROS1BUS1oyVUVNcHhnQT09IiwibWFjIjoiZTZjMWE5NDc5YzhhNTRiZjkzZTI4MWU1M2VkNDg4YmY0OWNjOWRmNjIzY2Y5YjZlMzA5MmE0NjU0MmQzODNiMSIsInRhZyI6IiJ9"
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InA3R2NjdlBic2dad1E2TnJlZDVpWlE9PSIsInZhbHVlIjoiai9Nd1RZSlROS1BUS1oyVUVNcHhnQT09IiwibWFjIjoiZTZjMWE5NDc5YzhhNTRiZjkzZTI4MWU1M2VkNDg4YmY0OWNjOWRmNjIzY2Y5YjZlMzA5MmE0NjU0MmQzODNiMSIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/files/cadre-tpA.pdf",
+        "https://fsao.uiz.ac.ma",
+        "https://fllao.uiz.ac.ma",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ii9idjFCaG5GUEIrTVZqVHZ0aEgrOUE9PSIsInZhbHVlIjoiUzYvdGhJTUQxMjBPbWY5cXNLVmtOQT09IiwibWFjIjoiYWQ1MWE3N2VkNDk4MTE3Y2YwZGJmZjM2ZmU2Zjk3YzI0Mjc5OWUzY2YyMDQ1NWZmNTZmZDQ2YjgzMTYxMTY0ZSIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InRPT1hjWjFLVVMrVzgwUThyUTBaRmc9PSIsInZhbHVlIjoib2oybU9XMzJjc2RWclV4RzhOamhKdz09IiwibWFjIjoiNjFiYzIyZThiNzI0ZTM0ZDE2NWJjOTk2MDBkODk0OGE0NzUxMzYxZmZiYjkyZDg0MDgzMmQyNmQxMjVhMjk2OCIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IkZSOU9uZ05zRmltR25jR2M2SWoxc2c9PSIsInZhbHVlIjoiTHFhS0FxRmxkZXRTS2FaU3VXaVBGQT09IiwibWFjIjoiOTU2OWZiNTAxZGM0ODY4MTI4MWE3NDBhODIyYjQ4YmZmYjMxZGMwZTM0MGFmY2ZjNTA0NDNmNzZhZmU5ZmNkMyIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IkUzSDIrY281ZUxQa2lLRDl1d2tSOXc9PSIsInZhbHVlIjoiSE1iUWY3MlBqS1NDL2l6ZWVTNmw5UT09IiwibWFjIjoiODMyZTkyOGY3YTAwMWQ0MmVkNzA2MmY3NTQ4ZWZlMGQwZjg1MWM3ZTc2OWViMjBlYmFhMzU2NTk2ZjY2YzNjZSIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImJmTkV3N1AzM0NlS1FrZVpkNDN0bXc9PSIsInZhbHVlIjoiMndlYWFEZEtYeGZYMkI0TzV5ZENkdz09IiwibWFjIjoiM2ZhMDJlYmJmOTc0MzY4ZWUyZTRmNjFmZDYzNjNiNzJmMDJjZjljYjc0Y2NhYTZjNWVmYTdhNTc1YjEwMWJiOCIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IndzcHByclhIOUo2eVlWemRpWjN5YlE9PSIsInZhbHVlIjoidnpKczBwdzE1b1ViclZ3S0pETklHZz09IiwibWFjIjoiZDdlYjNjYzYzMWY2Njk2MzhmZWZiYmUxYjI4MzNiNDQ5OWVkOThkYTgyY2MyODg4YjYyZWJhYzI2N2IwMjExYiIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InlJeUtKRlh3TjErUVlCYmhyTXpJOGc9PSIsInZhbHVlIjoieE9aMGU4aENKb2RmdmxCbHh6QnE1Zz09IiwibWFjIjoiNDY5M2VhNjlmMmY0MTlmNDMzZDQ3NjBmYWMzOWJhYzlmZmI2ZGMwODE2YTlhMzlmZjhmMDk0YWQ1YjJmNWNkNSIsInRhZyI6IiJ9"
     ],
     "fs_marrakech": [
         "https://www.uca.ma/fssm/fr",
@@ -2460,7 +2461,8 @@
         "https://www.uca.ma/flam/fr/news/pass-20262027",
         "https://docs.google.com/forms/d/14pyGjzb5JOel7Z2_oqXY0AJ6jLU2dZO1QVWC3SeJlFM/preview",
         "https://www.uca.ma/flam/fr/news/jamal42498",
-        "https://www.uca.ma/flam/fr/news/khaw42492"
+        "https://www.uca.ma/flam/fr/news/khaw42492",
+        "https://www.uca.ma/flam/fr/news/s3342522"
     ],
     "crmef_tanger": [
         "https://crmeftth.ma",
@@ -2734,7 +2736,8 @@
         "https://www.enim.ac.ma/event/seminaire-scientifique-contribution-de-lintelligence-artificielle-aux-performrnces-de-lindustrie-5-0",
         "https://www.enim.ac.ma/liste-des-candidats-retenus-pour-participer-au-concours-de-recrutement-dun-technicien-3eme-grade-specialite-genie-chimique-genie-energetique-sciences-de-la-matiere-chimie-genie-des-procedes",
         "https://www.enim.ac.ma/%d8%a5%d8%b9%d9%84%d8%a7%d9%86-%d8%b9%d9%86-%d8%aa%d9%86%d8%b8%d9%8a%d9%85-%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d8%aa%d9%88%d8%b8%d9%8a%d9%81-%d8%aa%d9%82%d9%86%d9%8a-%d9%88%d8%a7%d8%ad%d8%af-1",
-        "https://www.enim.ac.ma/event/digital-transformation-optimization-and-differential-games"
+        "https://www.enim.ac.ma/event/digital-transformation-optimization-and-differential-games",
+        "https://www.enim.ac.ma/%d8%a7%d9%84%d9%86%d8%aa%d8%a7%d8%a6%d8%ac-%d8%a7%d9%84%d9%86%d9%87%d8%a7%d8%a6%d9%8a%d8%a9-%d8%a7%d9%84%d8%ae%d8%a7%d8%b5%d8%a9-%d8%a8%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d8%aa%d9%88%d8%b8%d9%8a"
     ],
     "enfi_sale": [
         "https://enfi.ac.ma/wp-content/uploads/2019/09/Brochure-ENFI-SALE-Arabe-min.pdf",
@@ -2913,8 +2916,6 @@
         "https://www.univh2c.ma/fr/actualite/appel-candidatures-erasmus-volet-mobilite-universite-cadiz"
     ],
     "univ_cadi_ayyad": [
-        "https://www.uca.ma/fr/news/m-azzeddine-el-midaoui-reconduit-a-la-tete-du-ministere-de-lenseignement-superieur-de-la-recherche-scientifique-et-de-linnovation",
-        "https://www.uca.ma/fr/news/programmation-previsionnelle-du-2eme-tour-de-recrutement-des-nouveaux-doctorants",
         "https://www.uca.ma/fr/news/luniversite-cadi-ayyad-organise-la-deuxieme-edition-de-sa-formation-en-theatre",
         "https://www.uca.ma/fr/news/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%8A-%D8%B9%D9%8A%D8%A7%D8%B6-%D8%AA%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%85%D9%86-%D8%AA%D8%AD%D8%AF%D9%8A-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D9%83%D8%A7%D8%B1-%D8%A8%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-2026",
         "https://www.uca.ma/fr/news/luniversite-cadi-ayyad-lance-la-premiere-edition-du-moroccan-sahara-innovation-challenge-2026",
@@ -2962,7 +2963,9 @@
         "https://www.uca.ma/fr/news/cop31-luniversite-cadi-ayyad-presente-le-projet-toumali-au-pavillon-maroc",
         "https://www.uca.ma/fr/news/luniversite-cadi-ayyad-et-luniversite-nationale-du-costa-rica-renforcent-leur-cooperation-academique",
         "https://www.uca.ma/fr/mobilites/appel-a-candidature-bourses-erasmus-2026-2027-2",
-        "https://www.facebook.com/UCAInfos"
+        "https://www.facebook.com/UCAInfos",
+        "https://www.uca.ma/fr/news/education-musicale-une-formation-dediee-aux-etudiants-de-luniversite-cadi-ayyad",
+        "https://www.instagram.com/universite_cadi_ayyad"
     ],
     "univ_ucd": [
         "https://www.youtube.com/channel/UCNTbX8mEanI3hb-IfKbx_6w",
@@ -3007,7 +3010,10 @@
         "https://www.ucd.ac.ma/recrutement",
         "https://www.ucd.ac.ma/retour-en-images-sur-la-9%e1%b5%89-conference-internationale-macs9-a-lensa-del-jadida",
         "https://www.ucd.ac.ma/universite-chouaib-doukkali-decorations-royales-2026",
-        "https://www.ucd.ac.ma/ucd-mcma-convention-partenariat-assurance"
+        "https://www.ucd.ac.ma/ucd-mcma-convention-partenariat-assurance",
+        "https://www.ucd.ac.ma/%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%b4%d8%b9%d9%8a%d8%a8-%d8%a7%d9%84%d8%af%d9%83%d8%a7%d9%84%d9%8a-%d9%88%d8%a7%d9%84%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84%d9%85%d9%84%d9%83%d9%8a%d8%a9",
+        "https://www.ucd.ac.ma/ucd-sews-cabind-cooperation-industrielle",
+        "https://www.ucd.ac.ma/ucd-passation-fonctions-faculte-sciences-el-jadida-2026"
     ],
     "univ_umi": [
         "https://www.umi.ac.ma/%d8%a5%d8%b9%d9%80%d9%80%d9%80%d9%80%d9%80%d9%80%d9%80%d9%80%d9%80%d9%80%d9%80%d9%80%d9%80%d9%84%d8%a7%d9%86-%d9%84%d9%81%d8%a7%d8%a6%d8%af%d8%a9-%d8%b7%d9%84%d8%a8%d8%a9-%d8%ac%d8%a7%d9%85%d8%b9",
@@ -3103,7 +3109,8 @@
         "https://www.uh1.ac.ma/%d8%a7%d9%84%d8%b3%d9%8a%d8%af-%d8%a7%d9%84%d9%88%d8%b2%d9%8a%d8%b1-%d9%8a%d9%82%d8%af%d9%85-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%a7%d9%84%d9%85%d9%8a%d8%b2%d8%a7%d9%86%d9%8a%d8%a9-%d8%a7%d9%84%d9%81",
         "https://www.uh1.ac.ma/%d9%84%d8%a7%d8%a6%d8%ad%d8%a9-%d8%a7%d9%84%d9%85%d8%aa%d8%b1%d8%b4%d8%ad%d9%8a%d9%86-%d8%a7%d9%84%d9%85%d8%af%d8%b9%d9%88%d9%8a%d9%86-%d9%84%d8%a7%d8%ac%d8%aa%d9%8a%d8%a7%d8%b2-%d8%a7%d9%84%d9%85",
         "https://www.uh1.ac.ma/journee-detude-cooperation-universitaire-entre-le-maroc-et-lamerique-latine",
-        "https://www.uh1.ac.ma/luh1-participe-aux-rencontres-academiques-internationales-unilim"
+        "https://www.uh1.ac.ma/luh1-participe-aux-rencontres-academiques-internationales-unilim",
+        "https://www.uh1.ac.ma/deuxieme-edition-aicset-2026"
     ],
     "univ_usms": [
         "https://www.facebook.com/usms.ac.ma",
@@ -3260,7 +3267,6 @@
     ],
     "uiass_rabat": [],
     "ueuromed_fes": [
-        "https://ueuromed.org/fr/actualites/huit-chercheurs-de-luemf-distingues-parmi-les-2-de-scientifiques-les",
         "https://ueuromed.org/fr/articles/classement-international-ui-green-metric-2025",
         "https://ueuromed.org/fr/explorer-euromed/notre-universite/why-choose-us",
         "https://ueuromed.org/fr/prix-distinctions",
@@ -3309,7 +3315,8 @@
         "https://ueuromed.org/fr",
         "https://ueuromed.org/fr/actualites/round-university-ranking-2026-l-universite-euromed-de-fes-confirme-son-rang-de-leader-inconteste-de-l-enseignement-superieur-marocain",
         "https://ueuromed.org/fr/actualites/l-universite-euromed-de-fes-classee-premiere-au-maroc-par-le-classement-international-scholar-gps",
-        "https://ueuromed.org/fr/actualites/l-uemf-celebre-620-diplomes-une-10eme-promotion-a-la-croisee-des-savoirs-et-des-cultures"
+        "https://ueuromed.org/fr/actualites/l-uemf-celebre-620-diplomes-une-10eme-promotion-a-la-croisee-des-savoirs-et-des-cultures",
+        "https://ueuromed.org/fr/actualites/humaniser-l-histoire-une-reflexion-sur-le-passe-le-present-et-l-avenir-avec-mouna-hachim"
     ],
     "aui_ifrane": [
         "https://aui.ma",
@@ -3383,7 +3390,6 @@
         "https://ismac.ac.ma"
     ],
     "tawjihnet": [
-        "https://www.tawjihnet.net/bac-listes-resultats-licence-education-esef-ens-2026-2027",
         "https://www.tawjihnet.net/listes-oral-licence-education-centres-esef-ens-2026-2027",
         "https://www.tawjihnet.net/resultats-ecrit-et-liste-oral-inau-rabat-2026-2027",
         "https://www.tawjihnet.net/vb/threads/32459",
@@ -3432,7 +3438,8 @@
         "https://www.tawjihnet.net/concours-agregation-maroc-france-session-2027",
         "https://www.tawjihnet.net/preselection-profs-crmef-men-gov-17953-postes-2026",
         "https://www.tawjihnet.net/inscription-campus-france-maroc-tcf-2026-2027",
-        "https://www.tawjihnet.net/preselection-men-gov-concours-crmef-specialistes-1759-postes-2026-2027"
+        "https://www.tawjihnet.net/preselection-men-gov-concours-crmef-specialistes-1759-postes-2026-2027",
+        "https://www.tawjihnet.net/resultats-bourse-istihqaq-fm6-2026"
     ],
     "moutamadris": [
         "https://moutamadris.ma",
@@ -3561,8 +3568,6 @@
         "https://www.tawjih.info/ingenieur.php"
     ],
     "alwadifa_maroc": [
-        "https://www.alwadifa-maroc.com/offre/show/id/23849",
-        "https://www.alwadifa-maroc.com/offre/show/id/23848",
         "https://www.alwadifa-maroc.com/offre/show/id/23854",
         "https://www.alwadifa-maroc.com/offre/show/id/23853",
         "https://www.alwadifa-maroc.com/offre/show/id/23862",
@@ -3610,7 +3615,9 @@
         "https://www.alwadifa-maroc.com/offre/show/id/23914",
         "https://www.alwadifa-maroc.com/offre/show/id/23919",
         "https://www.alwadifa-maroc.com/offre/show/id/23918",
-        "https://www.alwadifa-maroc.com/offre/show/id/23923"
+        "https://www.alwadifa-maroc.com/offre/show/id/23923",
+        "https://www.alwadifa-maroc.com/offre/show/id/23927",
+        "https://www.alwadifa-maroc.com/offre/show/id/23926"
     ],
     "emploi_public": [
         "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/186b7e52-ca1f-4a8c-a351-ec24ed3e2a72",
@@ -3930,11 +3937,10 @@
         "https://encgt.uae.ac.ma/avis-aux-nouveaux-etudiants-demande-et-retrait-de-la-carte-detudiant-annee-universitaire-2026-2027",
         "https://encgt.uae.ac.ma/lancement-de-la-plateforme-nationale-du-cnde-des-ressources-pedagogiques-numeriques-accessibles-gratuitement",
         "https://encgt.uae.ac.ma/avis-des-resultats-de-lentretien-relatif-a-la-mobilite-doctorale-a-luniversite-de-sannio-appel-n-2-annee-universitaire-2026-2027",
-        "https://encgt.uae.ac.ma/avis-de-soutenance-de-these-de-doctorat-m-abdelilah-hamimid"
+        "https://encgt.uae.ac.ma/avis-de-soutenance-de-these-de-doctorat-m-abdelilah-hamimid",
+        "https://encgt.uae.ac.ma/concours-dacces-au-cycle-master-affichage-des-listes-dattente-5-temps-normal-annee-universitaire-2026-2027"
     ],
     "univ_ump": [
-        "https://www.ump.ma/storage/images/1/Gallery/5e3d35b571fef.jpg",
-        "https://www.ump.ma/storage/images/1/Gallery/5f609526cb2be.jpg",
         "https://www.ump.ma/storage/images/1/Gallery/5f033dfc39035.png",
         "https://www.ump.ma/storage/images/1/Gallery/5f033e3ce632e.png",
         "https://www.ump.ma/storage/images/1/Gallery/5f033c4065056.png",
@@ -3982,6 +3988,8 @@
         "https://www.ump.ma/fr/actualite/statistique-layh-almtrshhyn-almdaaoyn-lagtyaz-akhtbar-almrhl-althany-alkhas-bmbara-altothyf-fy-atar-astath-mhadr-aldrg-a-lfayd-kly-alaalom-o-altknyat-taoryrt-tkhss",
         "https://www.ump.ma/fr/actualite/statistique-layh-almtrshhyn-almdaaoyn-lagtyaz-akhtbar-almrhl-althany-alkhas-bmbara-altothyf-fy-atar-astath-mhadr-aldrg-a-lfayd-kly-alaktsad-o-altdbyr-taoryrt-tkhss",
         "https://www.ump.ma/fr/actualite/physiologie-vegetale-layh-almtrshhyn-almdaaoyn-lagtyaz-akhtbar-almrhl-althany-alkhas-bmbara-altothyf-fy-atar-astath-mhadr-aldrg-a-lfayd-almdrs-alotny-alaalya-llsnaaa-alghthayy-o-albyotknologya-brka-ntkhss",
-        "https://www.ump.ma/fr/actualite"
+        "https://www.ump.ma/fr/actualite",
+        "https://www.ump.ma/fr/notes/bourse-de-mobilite-erasmus-avec-luniversite-degli-studi-di-milano-italie-2",
+        "https://www.ump.ma/fr/notes/12e-edition-du-concours-francophone-international-ma-these-en-180-secondes-edition-2026"
     ]
 }
