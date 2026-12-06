@@ -1065,8 +1065,6 @@
         "https://www.fmpc.ac.ma/2%e1%b5%89-annee-pharmacie-repartition-des-groupes-des-tp-de-biochimie-structurale-et-metabolique"
     ],
     "fmp_agadir": [
-        "https://fmpa.uiz.ac.ma/stages-dexternat-5eme-annee-2026-2027-2eme-periode",
-        "https://fmpa.uiz.ac.ma/stages-dexternat-4eme-annee-2026-2027-2eme-periode",
         "https://fmpa.uiz.ac.ma/stages-dexternat-3eme-annee-2026-2027-2eme-periode",
         "https://fmpa.uiz.ac.ma/avis-aux-etudiants-de-la-5eme-annee-seance-daccompagnement",
         "https://fmpa.uiz.ac.ma/avis-examens-cliniques-session-novembre-2026",
@@ -1114,7 +1112,9 @@
         "https://fmpa.uiz.ac.ma/liste-des-etudiants-pour-le-passage-des-examens-cliniques-chirurgie-session-novembre-2026",
         "https://fmpa.uiz.ac.ma/avis-aux-etudiants-de-7-eme-annee-pour-laffectation-au-stage-interne",
         "https://fmpa.uiz.ac.ma/avis-aux-candidats-admis-au-concours-de-residanat-session-du-16-novembre-2026",
-        "http://fmpa.uiz.ac.ma/category/news"
+        "http://fmpa.uiz.ac.ma/category/news",
+        "https://fmpa.uiz.ac.ma/liste-des-etudiants-pour-le-passage-des-examens-cliniques-pediatrie-session-novembre-2026",
+        "https://fmpa.uiz.ac.ma/liste-des-etudiants-pour-le-passage-des-examens-cliniques-medecine-session-novembre-2026"
     ],
     "fmp_laayoune": [
         "http://fmpl.uiz.ac.ma/category/avis/",
@@ -1967,14 +1967,6 @@
         "https://www.flsh-agadir.ac.ma?p=36972"
     ],
     "fp_ouarzazate": [
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InJWeDZMVlhHTnAvZjBXQ0VoV0ttL3c9PSIsInZhbHVlIjoiNzhERlUvS1FONEZmQitpVDZsa1JHdz09IiwibWFjIjoiZTk3ODM1YzRjYjUxNmFjMjk2M2Y4ZWUwMzk0NDM3YjY3NzU2ZTJjZjhmMjU2MTZjMzA0M2NkOWUxYjI5Nzg0ZSIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/GE26/login.php",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InlhTTVVVmtQc0RIdDVjTjJSNEFaNmc9PSIsInZhbHVlIjoiMDZMUFpUeWtJWmdhU1U0TkRzMk12dz09IiwibWFjIjoiMGExOGVhN2QzMGEyM2M4OTNjNzZmMDExYWNiYzZiMWRiY2NiMjcyYjI5Y2UxMWExM2RhZGI2MWJiYTc3ODQ3NSIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IkhtbGtCZDllWW40emNZQWxER016Wnc9PSIsInZhbHVlIjoiV3d6VzZlU3FTMUtsTUk1YS94SzlVdz09IiwibWFjIjoiN2JiZmQyNzc1NzczN2RlMjYzMTY2NjU1ZjE1OGQ4NmRlYjRhODgwNmJkZTM1Mzk0NTM2OGIyNDk5M2NlYjVlYiIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IkNwR1dlcVBqQlRwVGZmVml6aC93VXc9PSIsInZhbHVlIjoiSXRaMEUrdHpSMHRBV1F5cnJCOGpnQT09IiwibWFjIjoiOGRiMzMxNWMxNGE2YjVjZTBiZTQ2YThiNmMwM2Q0MTA2ZjcyZDYzMTgzMTg0NTk2ZmZhYWQ3ZTk5ZDUyYzVkYyIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlRKSko2amJwbkZDakNaMlNzMlNMWEE9PSIsInZhbHVlIjoiTG84UWFKSEwxaWFwT05vZjlvVE9UZz09IiwibWFjIjoiMTc3N2QwYTQxNzg1ODJlZTQzYjg1NTI0Njg0ZDQ3YmMzOGMxMTU5YzhiMmY5ODZiZGY4YTkwMTY1MTcxYjk1MiIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ikk3MWw4YVM2V1NnMXhsOGdHMmFoMWc9PSIsInZhbHVlIjoiWlRsd0tLd0QxV0srWWp4MEpBMk1uQT09IiwibWFjIjoiZDhiNjIxMDExYWU2MjdkMmQxNDY4ZWE3ZjlhYjExZmU4ZDc5OTg4OGVmODY0OTExM2I0ZmQ1M2Q1ZGJjNjk1NiIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImRiTWdWQlZnSXFKYjhyQUVpazJGS0E9PSIsInZhbHVlIjoiMmVjbDd3SmhCbHcwVExlbW83ZDRsUT09IiwibWFjIjoiOGQ4MDViMjA0MmZjODlkMDI3ZWQ2OTVmNTYxMTM2NmIxMTVhOWJhNTMzN2U5Zjc2NmZkOTI0NzZjNjdkNzg5NCIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InI3WkZ6ZUhldlJFb2RSdWIxOGxNWXc9PSIsInZhbHVlIjoiNlFoNkFuTXpGTy9MK3Y4K0ZmZVg1dz09IiwibWFjIjoiZGQ2MjA3OTA3MWI4ZmM3NmVlN2NhYzY1NzUwYWVkZDZmNTVhMGJiYmQwZjhlMTE0NDZjOGE2NzYyOTNlOGM4NCIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/files/Calendar.pdf",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IjVBSHRkb2UyeENLbVZuTVhib3BhR2c9PSIsInZhbHVlIjoiZ3BjeGdFM1hWQ3hVeDdJN0d6ZCtwUT09IiwibWFjIjoiM2VjNjI2NzU2ODBmNzgyZDc3NzExNDIzZjYzYmMwZWRmNDA3ZjAwYTFkOTBhNzIyODRjNjMyYzBlZTdkZWJiMSIsInRhZyI6IiJ9",
@@ -2016,7 +2008,15 @@
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlhqWEVQeFVyOWlRRlUvbDJqQXpLWkE9PSIsInZhbHVlIjoiUXhaVWdBamFiR2dBdzRoZEVpTzF1Zz09IiwibWFjIjoiMDc3YzA0MGY1M2EwZjYwMWUxYjEzN2ZlZjdjYzVlNWM4MDVhNmM0Mzc2NDNhMDE3ZDVlN2E1Njc5ODEwOGNjZCIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InI1M3BudmU3RXFFRVNmK0RXdkUyL3c9PSIsInZhbHVlIjoiQXZoSVRabWpmSVN5SlcrL3FPS2pxdz09IiwibWFjIjoiYjE5ZDE3YTk2NTk3ZWM0MGU5YzcwMjUxZTM4ZjI0ODUyNGYyZTZlYjVhMWM5YmY2MDk3NzRkOGQ4NWNkMTY4ZSIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IjVTM01Fc29BSUUzV3h1eWJHa1h1clE9PSIsInZhbHVlIjoibFp0bzlNMGlyV0JqL0ZySkZPSWFyUT09IiwibWFjIjoiZGYzZjg2MzFmZjYzNzZmYWJlZjg0NDUwYTQwNmQ4OTQwNDU0M2I4ZjE0ZWEwMmM0OGI1NGEyNTMzZWU1NjY4ZCIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ii9qcENTcUo5ZUJqQndzTnN0RGpzdXc9PSIsInZhbHVlIjoiZTBmejJQYktBbDJ4MnRZd0l1eEp0dz09IiwibWFjIjoiNjNkMzE4OGZjNDk5NTFlYjUzZTk2OTFjZmFlZTc4MzJhZmQ4ODc5OTU2NjIzYTA0MmM0MmViYmQxOWYxMWE5OSIsInRhZyI6IiJ9"
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ii9qcENTcUo5ZUJqQndzTnN0RGpzdXc9PSIsInZhbHVlIjoiZTBmejJQYktBbDJ4MnRZd0l1eEp0dz09IiwibWFjIjoiNjNkMzE4OGZjNDk5NTFlYjUzZTk2OTFjZmFlZTc4MzJhZmQ4ODc5OTU2NjIzYTA0MmM0MmViYmQxOWYxMWE5OSIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/Avis-doctorat",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImNyNjJIZzZTb2w0b2lweXJndHUxS2c9PSIsInZhbHVlIjoiQWwxeGdPNXVvaUd6L1lZR2I3Y0IxUT09IiwibWFjIjoiZDBlZDBiMDg3NDIxNDNjNDI2OTczYTM5ZDZmNjIxNzdlZmFjZmNiNWMwYTg5MjJjZTZkZjYyMmNlZDZkMzM1MiIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlNhM0FNTjBMbnhlK1BnQ3FidGU2Ync9PSIsInZhbHVlIjoieHFXaTk3Uk11UUpaRzA3WFRrYmZhQT09IiwibWFjIjoiNzQ5NmM4Nzc1ZDk1NzVmZGQyNTk1MDk2NjZmODEzZjVjNTcyNzg1MWY3OTYwNGIwYmRkMDliYzNhNDU2Y2FkNyIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IkpsZXV5SHpDeGhIdGZYRm01VzM5c1E9PSIsInZhbHVlIjoiTUpiYnhSUWl6MGdEV0xrVVF5WEpCZz09IiwibWFjIjoiMjMxYjVhMDY1MmFkNjZhZDk4NDhiNzM1OTgyMzFkMzY2M2I1YTZiNjgxNmQwMDg1YTUyMDdjZTY1MzQxZDRjOCIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImhMc2tVT1pxekhuQkU4TFJvWjd5cnc9PSIsInZhbHVlIjoiL0YrRlNPZ05PZEo3TTRIK1NMMHRUZz09IiwibWFjIjoiNzM5ZTJkNGY5NWJjYjcwM2Y5M2NiZWQxNjE0YjcxOGFlZDE4NmIyNmQ2NzM2NmUzZmQ4MTgyN2FjZGIwOTU0OCIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IkxtVERCemtFTEtuYjZYeHl2NnlhdVE9PSIsInZhbHVlIjoiVllLK0pQOWVHUFJrdEZIb2cwK2pWdz09IiwibWFjIjoiZmViMGE5ZDM5NTZlMDYyODc4MzBhZmQ2OTNkOTcxNTQ4MjYxN2MxODVkZWEzN2UyNWMxZjc0ODg3MTEzOTFkZCIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ii9ia3plNGppR0J2a1NKRUJhSDBDQmc9PSIsInZhbHVlIjoiYnJualhvSUdhNTdkeUljeUMzY3BHQT09IiwibWFjIjoiNjljNmQ1N2FkZmFhNTJjOWUwZDg2NDc3MDYyZTMyZDUwNjQ1ZjMxZTBiYjVmMjkyYzc2MDEwN2M3NjFiOTljNSIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InJKc0d6T2ZiOG52UFl4WTFGNk4xckE9PSIsInZhbHVlIjoiY2ovQllwaVVrdkF5U2JtR1g3bTl3UT09IiwibWFjIjoiZmNlZTkyNjliMmIwNGM3MmIzZGQ3OWFhY2JjYTA3NTlhYjNjMDM5Yzk5OGIzZDIzNmFkY2NlOGJkNDQ4OGFmNSIsInRhZyI6IiJ9"
     ],
     "fs_marrakech": [
         "https://www.uca.ma/fssm/fr",
@@ -3955,7 +3955,6 @@
         "https://encgt.uae.ac.ma/avis-de-soutenance-dhabilitation-universitaire-mme-hachimi-amina"
     ],
     "univ_ump": [
-        "https://www.ump.ma/fr/actualite/listes-des-candidats-retenus-pour-passer-lepreuve-orale-du-concours-de-recrutement-des-administrateurs-a-la-faculte-deconomie-et-de-gestion-de-taourirt",
         "https://www.ump.ma/fr/actualite/layh-almtrshhyn-almdaaoyn-lagtyaz-almrhl-althany-kly-alaalom-o-altkntyat-taoryrt",
         "https://www.ump.ma/fr/actualite/avis-de-concours-pour-le-recrutement-des-maitres-de-conferences-20112029",
         "https://www.ump.ma/fr/actualite/aaalan-mbaryat-tothyf-lfayd-almossat-algamaay-btaoryrt",
@@ -4004,6 +4003,7 @@
         "https://www.ump.ma/storage/images/1/Gallery/5f033a159af71.png",
         "https://www.ump.ma/storage/images/1/Gallery/5f033d5d26a6f.png",
         "https://www.ump.ma/storage/images/1/5f60989f5e8f9.png",
-        "https://www.ump.ma/storage/images/1/Gallery/5f033e3ce632e.png"
+        "https://www.ump.ma/storage/images/1/Gallery/5f033e3ce632e.png",
+        "https://www.ump.ma/storage/images/1/Gallery/5e3d35e2dea62.jpg"
     ]
 }
