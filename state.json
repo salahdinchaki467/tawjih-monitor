@@ -1039,10 +1039,6 @@
         "https://www.um5.ac.ma/um5"
     ],
     "fmp_casablanca": [
-        "https://www.facebook.com/FaculteMedecinePharmacie",
-        "https://www.instagram.com/fmpc_uh2c",
-        "http://www.fmpc.ac.ma",
-        "https://www.fmpc.ac.ma/avis-de-concours-de-recrutement-des-maitres-de-conferences-a-la-faculte-de-medecine-et-de-pharmacie-de-beni-mellal-session-du-10-decembre-2026",
         "https://www.fmpc.ac.ma/examens-cliniques-repartition-des-candidats-par-service-epreuve-de-gynecologie-mardi-10-novembre-2026",
         "https://www.fmpc.ac.ma/liste-des-candidats-au-concours-de-residanat-session-16-novembre-2026",
         "https://www.fmpc.ac.ma/calendrier-du-concours-de-residanat-session-16-novembre-2026",
@@ -1088,7 +1084,11 @@
         "https://www.fmpc.ac.ma/medecine-calendrier-des-examens-remodifie-de-la-session-dautomne-2026-2027",
         "https://www.fmpc.ac.ma/liste-actualisee-des-convoques-aux-examens-cliniques-session-de-decembre-2026",
         "https://www.fmpc.ac.ma/pharmacie-calendrier-modifie-des-examens-de-la-session-dautomne-2026-2027",
-        "https://www.fmpc.ac.ma/medecine-calendrier-modifie-des-examens-de-la-session-dautomne-2026-2027"
+        "https://www.fmpc.ac.ma/medecine-calendrier-modifie-des-examens-de-la-session-dautomne-2026-2027",
+        "https://www.fmpc.ac.ma",
+        "https://www.fmpc.ac.ma/postes-proposes-pour-le-deuxieme-concours-national-de-residanat-au-titre-de-lannee-2026-session-du-16-11-2026",
+        "https://www.fmpc.ac.ma/pharmacie-calendrier-des-examens-remodifie-de-la-session-dautomne-2026-2027",
+        "https://www.fmpc.ac.ma/liste-des-candidats-convoques-a-lexamen-oral-du-concours-de-recrutement-dun-maitre-de-conferences-en-chimie-au-profit-de-la-fmpc-session-du-14-novembre-2026"
     ],
     "fmp_agadir": [
         "https://fmpa.uiz.ac.ma/avis-examens-cliniques-session-novembre-2026",
@@ -2002,13 +2002,6 @@
         "https://www.flsh-agadir.ac.ma?p=37002"
     ],
     "fp_ouarzazate": [
-        "https://fpo.uiz.ac.ma/files/cadre-tpA.pdf",
-        "https://fsao.uiz.ac.ma",
-        "https://fllao.uiz.ac.ma",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlhQbHNXNjhzSHNPdkZEUEtLNDNvbVE9PSIsInZhbHVlIjoicUVpVmc5ZEFrZGFHSi9hMStMU1MyZz09IiwibWFjIjoiZTFlN2Y4Y2IyNjBjMGFmZTc5ZjVkYTUwN2M2YWUxZDQ4MWRjYjcyZDkzZTQ2OWRkZDFkYmRhZWFmMGFlY2FjMSIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IkpLK2hURlN0aXhHTVJzbHBQamtvekE9PSIsInZhbHVlIjoiZUJpaGdXaDJSZFN1MGsxMUpwUDkyUT09IiwibWFjIjoiOTJjYTU4NjlkZGRlNTYxYWJiNzE3YzRjM2YzYWEyMzE1N2QzODkzZDE5ZGZjYzA0ODI4Y2JiNTQzZTE0Yjc2MiIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InB4Z2haYnM1cU5KdE1xMDJsR1EyK2c9PSIsInZhbHVlIjoiUVNmbmZGNzRvbzRJVVFzeHVqcEVmZz09IiwibWFjIjoiZGJjNTJiMTYwMmE4MTQ5NjE2MzQ2Mjc4YTEwMWM2MDUyYjYzNWJhNjMwZGFkZThjMzk3YjJkYzU1MDY5NmY2ZiIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImJTNXRBd21CMGt6WCt0d3VEOXVKMlE9PSIsInZhbHVlIjoiMXdmTXRrSlBma25jd1hnTHdWMitYQT09IiwibWFjIjoiM2VkMGQ2ZDFiNGYzOTNjZGNlNGVlZGQ0ODM4OWY1NTIzYTk3MzhiOTNmYzQ5M2M0NjhiYzBjOTdlNTNmODQzMyIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlV4V1JjZElZV0pqdHF2ZGRUMklhUHc9PSIsInZhbHVlIjoicnh0K0U1WnVFZXB0T25qVGFoczhPZz09IiwibWFjIjoiZjllZDRhOTAyNDIwMzJlMzljMzAwYzgyZmMwNGZiYmZhOTZhYWVkM2IwNDgzNDVhMTM1ZjI5N2EwNTFlMTg4ZiIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImlYL0lpN2R1TTVQRjhhL0VGSFQ0SUE9PSIsInZhbHVlIjoick52eGQ3NHNia0RVamFNdW05b0g3dz09IiwibWFjIjoiMjRiNjQxYmE5YjAzMGZlZTI1YzlhMTNiN2UwNDVjMDY3ZTYzY2JlMzI1Y2MyNTNiN2M5MjIwMzQwNTRjNjQwYiIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Im5oL1RERWpYRGc0bVpOT0ZSZW5oNHc9PSIsInZhbHVlIjoieFdDMUtyUnBPSDAvdlltVS9QTmtjdz09IiwibWFjIjoiZDU3MGU0Y2RjM2JkZmZjMTJiOTkwNGMzMzFiZTBmNDIyYWJiNGJjOGE2YzljMzM3YWUwYzM2ODAwYzg0NTBiMCIsInRhZyI6IiJ9",
@@ -2051,7 +2044,14 @@
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlN6UnQybFRrY3BDRkYvTlh0SlVaT0E9PSIsInZhbHVlIjoiVUVJSG5IWDA2QUx5VVRNdkIxaVlMZz09IiwibWFjIjoiZjZlODI4NWVhNTIwZjRlZDE0MmQ3ZmUzOTk1M2YwYWZkYjY1YTA4M2ZlNDg2NzUyMjcyZjE4YzcyYjc0MDEyMyIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImNXR01zcm5DUXZKaU1URTFHeUY5Znc9PSIsInZhbHVlIjoiMVJqbFFzNXQ2T0VJQ05QWExUUGVTZz09IiwibWFjIjoiMjFjNTcyZWYyYWM4ODdjMWY2OWRmYzYxM2NhZWYzYjU3NDYyY2U3NjRkZmQ2Y2Q2MjBjMmYyODIyZDhiZGQ0NiIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IkdTRFp2UmF0alAyT2lmbldsTlk5a2c9PSIsInZhbHVlIjoiVFlMQ05JVlRHVXNjV1BnNjB4Ulp0QT09IiwibWFjIjoiYjFmMjkxOWYyNTY2YWEwYTBkNTI3ZDAxMjkwYjY3MjEzYmQxZmU0MGMzZDVlZDVmMmU4NWZmOTRmOThjNTkxMCIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImsrOTA0MTJNTldqVnVlbll5VTd4L0E9PSIsInZhbHVlIjoiSmhFZUNndThYY0xOcy9KRjlOOWxGQT09IiwibWFjIjoiMGZiMmU5OGIzMzQ4NGVlYWFlZGM5YjFiOTVlNTIzNGQ2YjM4M2I0ZGUwYTljNGE2ODIzY2I2ZjRhZjA0MWJlMCIsInRhZyI6IiJ9"
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImsrOTA0MTJNTldqVnVlbll5VTd4L0E9PSIsInZhbHVlIjoiSmhFZUNndThYY0xOcy9KRjlOOWxGQT09IiwibWFjIjoiMGZiMmU5OGIzMzQ4NGVlYWFlZGM5YjFiOTVlNTIzNGQ2YjM4M2I0ZGUwYTljNGE2ODIzY2I2ZjRhZjA0MWJlMCIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ik1qakpGYjA2Q3ZmKzZHMEVlVnI5cHc9PSIsInZhbHVlIjoiU2YvdTRZelQrM0Z3YTAvZFdFWDJidz09IiwibWFjIjoiNWMwZjMwMzA0MDFlNWEzYWI4ZTZhMDBmNzRlYmY3N2IzNTE2ZTcwZTRiNTczNDczOTI1YTA1NGZmMTg2YWI0YSIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Imt0SzJtQlF1Z3VrVXc5enRJUENQYnc9PSIsInZhbHVlIjoidUdEMHlRS21VaDRrQnYxM2J5YXpOUT09IiwibWFjIjoiN2RjNTg0ODY5OGI4Yzk0MzU5ZjJlYjhlMDg5MGY4MzBjOThhYjE2NjQ3NjdhNzE5ZDU5MTY2NTZjMjA5ZGQyNCIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlU3MWV3U3NremVQN1JRRUYwa1BYRlE9PSIsInZhbHVlIjoiS2o1K2NIQmRZdWd3NlBXSENaUWFPZz09IiwibWFjIjoiZDYxYzEzODQzMWZjYTA0YWZkOTY3ZTgyN2MwOWYxYzczNTA4YzVmMDI4OTA4Nzg3YjllMDRiMDE3NTdkNWIxNiIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlRkakhLcTVoQ3NtaS9LQmlHRW9YYkE9PSIsInZhbHVlIjoiV3M4Wk5ub2NCblpOZW5rSjB2aWE3UT09IiwibWFjIjoiZDA4Y2Q1ZTQxYTg1MjM5NTljZjZhZmI2ZjQ3M2VhZWYyNGE3ZDliZDRiNjU4YzEyYjY1NjEzMTczNWNiZTFmNCIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ii9RVDlQbkNET2t4Z1ljbSszbS9FU0E9PSIsInZhbHVlIjoiRXlJenVJREJxdVRWYm5vVkVaaytqZz09IiwibWFjIjoiYTA1NDJjMjBkNGZiMjFjOTBmMGI2N2NmYzA2ZmY0OThlMDIwOGUyMDEwY2JkYjZkYjQ1ZGE1ZjZiNTJjZWNkOCIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlVBZnpJeUFwSE5qSHFaVFFCNCtFWFE9PSIsInZhbHVlIjoiVzZtV290c1d1bnVJbjVpREZRak56QT09IiwibWFjIjoiM2UwNmUzNjQ0ZTVjYjlkNmY3MDI0OTVlZTliODVhNDBiMGRlNzhmMmQyMGQ2YTRhMzZmZDA5NTYxNzJlOWY3OCIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImpLdVBRN01nWnVLaWZacWF5c3psY3c9PSIsInZhbHVlIjoiNGt5YXpYK1BxdlIwTjkxYXlQV0NvZz09IiwibWFjIjoiY2I4NWJjMDdiNzY2YjgyYWY3ZDFiMWZkNjY0ZjM5MTZhNzc3NjIzMWQwZmM4OWUxOWY4NjljMTdkYzM3Y2U0OSIsInRhZyI6IiJ9"
     ],
     "fs_marrakech": [
         "https://www.uca.ma/fssm/fr",
@@ -2562,19 +2562,6 @@
     ],
     "flsh_mohammedia": [],
     "flsh_ain_chock": [
-        "https://www.flsh-uh2c.ac.ma/docs/2026/Ecrit_JC_temp_normal.pdf",
-        "https://www.flsh-uh2c.ac.ma/docs/2026/Orale_osra_grp4.pdf",
-        "https://www.flsh-uh2c.ac.ma/docs/2026/Ecrit_MDT.pdf",
-        "https://www.flsh-uh2c.ac.ma/docs/2026/Liste_admis_SLEC.pdf",
-        "https://www.flsh-uh2c.ac.ma/docs/2026/Ecrit_MNAD_v2.pdf",
-        "https://www.flsh-uh2c.ac.ma/docs/2026/Liste_orale_ALDS.pdf",
-        "https://www.flsh-uh2c.ac.ma/docs/2026/Admis_osra.pdf",
-        "https://www.flsh-uh2c.ac.ma/docs/2026/Orale_MNAD.pdf",
-        "http://www.flsh-uh2c.ac.ma",
-        "http://www.flsh-uh2c.ac.ma/index.php?page=2",
-        "http://www.flsh-uh2c.ac.ma/guide_etudiant_CME-1.PDF",
-        "http://cme.enssup.gov.ma",
-        "http://vcc.careercenter.ma/vcc/region/Casablanca",
         "https://www.flsh-uh2c.ac.ma/docs/2026/Orale_MDT.pdf",
         "https://www.flsh-uh2c.ac.ma/docs/2026/Minhaty.pdf",
         "https://www.flsh-uh2c.ac.ma/docs/2026/Ecrit_JC_temp_amenage.pdf",
@@ -2611,7 +2598,20 @@
         "https://www.flsh-uh2c.ac.ma/docs/2026/socio_questionnaire.pdf",
         "https://www.flsh-uh2c.ac.ma/docs/2026/chi_questionnaire.pdf",
         "https://www.flsh-uh2c.ac.ma/docs/2026/psy_questionnaire.pdf",
-        "https://www.flsh-uh2c.ac.ma/docs/2026/ama_questionnaire.pdf"
+        "https://www.flsh-uh2c.ac.ma/docs/2026/ama_questionnaire.pdf",
+        "https://www.flsh-uh2c.ac.ma/docs/exams/aut_2026-2027/dates/isl_s1_session1.pdf",
+        "https://www.flsh-uh2c.ac.ma/docs/exams/aut_2026-2027/dates/isl_s3_session1.pdf",
+        "https://www.flsh-uh2c.ac.ma/docs/exams/aut_2026-2027/dates/isl_s5_session1.pdf",
+        "https://www.flsh-uh2c.ac.ma/docs/exams/aut_2026-2027/dates/ara_s1_session1.pdf",
+        "https://www.flsh-uh2c.ac.ma/docs/exams/aut_2026-2027/dates/ara_s3_session1.pdf",
+        "https://www.flsh-uh2c.ac.ma/docs/exams/aut_2026-2027/dates/ara_s5_session1.pdf",
+        "https://www.flsh-uh2c.ac.ma/docs/exams/aut_2026-2027/dates/hist_s1_session1.pdf",
+        "https://www.flsh-uh2c.ac.ma/docs/exams/aut_2026-2027/dates/hist_s3_session1.pdf",
+        "https://www.flsh-uh2c.ac.ma/docs/exams/aut_2026-2027/dates/hist_s5_session1.pdf",
+        "https://www.flsh-uh2c.ac.ma/docs/exams/aut_2026-2027/dates/fra_s1_session1.pdf",
+        "https://www.flsh-uh2c.ac.ma/docs/exams/aut_2026-2027/dates/fra_s3_session1.pdf",
+        "https://www.flsh-uh2c.ac.ma/docs/exams/aut_2026-2027/dates/fra_s5_session1.pdf",
+        "https://www.flsh-uh2c.ac.ma/docs/exams/aut_2026-2027/dates/ang_s1_session1.pdf"
     ],
     "flsh_kenitra": [],
     "flsh_jadida": [
@@ -3163,10 +3163,6 @@
         "https://www.uh1.ac.ma/%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84%d8%ad%d8%b3%d9%86-%d8%a7%d9%84%d8%a3%d9%88%d9%84-%d8%aa%d8%ad%d8%aa%d8%b6%d9%86-%d8%a7%d9%84%d8%a3%d9%8a%d8%a7%d9%85-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a"
     ],
     "univ_usms": [
-        "https://www.facebook.com/usms.ac.ma",
-        "http://www.usms.ac.ma",
-        "https://www.usms.ac.ma",
-        "http://www.usms.ac.ma/node/1127",
         "http://www.usms.ac.ma/node/1126",
         "http://www.usms.ac.ma/node/1124",
         "http://www.usms.ac.ma/node/1121",
@@ -3208,7 +3204,15 @@
         "http://www.usms.ac.ma/node/1201",
         "http://www.usms.ac.ma/node/1200",
         "http://www.usms.ac.ma/node/1204",
-        "http://www.usms.ac.ma/node/1203"
+        "http://www.usms.ac.ma/node/1203",
+        "http://www.usms.ac.ma/node/1243",
+        "http://www.usms.ac.ma/node/1242",
+        "http://www.usms.ac.ma/node/1241",
+        "http://www.usms.ac.ma/node/1240",
+        "http://www.usms.ac.ma/node/1238",
+        "http://www.usms.ac.ma/node/1236",
+        "http://www.usms.ac.ma/node/1235",
+        "http://www.usms.ac.ma/node/1234"
     ],
     "univ_uit": [
         "https://www.uit.ac.ma/avis-important-aux-doctorants-nayant-pas-valide-un-ou-plusieurs-modules-obligatoires/",
@@ -3622,9 +3626,6 @@
         "https://www.tawjih.info/ingenieur.php"
     ],
     "alwadifa_maroc": [
-        "https://www.alwadifa-maroc.com/offre/show/id/23896",
-        "https://www.alwadifa-maroc.com/offre/show/id/23895",
-        "https://www.alwadifa-maroc.com/offre/show/id/23899",
         "https://www.alwadifa-maroc.com/offre/show/id/23903",
         "https://www.alwadifa-maroc.com/offre/show/id/23901",
         "https://www.alwadifa-maroc.com/offre/show/id/23900",
@@ -3671,7 +3672,10 @@
         "https://www.alwadifa-maroc.com/offre/show/id/23983",
         "https://www.alwadifa-maroc.com/offre/show/id/23993",
         "https://www.alwadifa-maroc.com/actualite/show/id/2180",
-        "https://www.alwadifa-maroc.com/actualite/show/id/2181"
+        "https://www.alwadifa-maroc.com/actualite/show/id/2181",
+        "https://www.alwadifa-maroc.com/offre/show/id/23997",
+        "https://www.alwadifa-maroc.com/offre/show/id/23996",
+        "https://www.alwadifa-maroc.com/offre/show/id/23995"
     ],
     "emploi_public": [
         "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/186b7e52-ca1f-4a8c-a351-ec24ed3e2a72",
