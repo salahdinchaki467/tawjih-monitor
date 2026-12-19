@@ -1700,7 +1700,6 @@
         "https://isadac.ma/./assets/docs/procedure.pdf"
     ],
     "fsjes_agdal": [
-        "http://fsjes-agdal.um5.ac.ma/fr/node/3057",
         "http://fsjes-agdal.um5.ac.ma/fr/node/3110",
         "http://fsjes-agdal.um5.ac.ma/fr",
         "http://fsjes-agdal.um5.ac.ma/index.php/fr/node/3057",
@@ -1749,7 +1748,8 @@
         "http://fsjes-agdal.um5.ac.ma/node/524",
         "http://fsjes-agdal.um5.ac.ma/node/526",
         "http://fsjes-agdal.um5.ac.ma/sites/default/files/avis/2026-12/Ouverture%20platforme%2018%20Decembre.pdf",
-        "http://fsjes-agdal.um5.ac.ma/sites/default/files/avis/2026-12/Ouverture%20platforme%2018%20Decembre_0.pdf"
+        "http://fsjes-agdal.um5.ac.ma/sites/default/files/avis/2026-12/Ouverture%20platforme%2018%20Decembre_0.pdf",
+        "http://fsjes-agdal.um5.ac.ma/sites/default/files/avis/2026-12/Ouverture%20platforme%2018%20Decembre%20.pdf"
     ],
     "fsjes_souissi": [
         "http://fsjes-souissi.um5.ac.ma/node/501",
@@ -2017,14 +2017,6 @@
         "https://www.flsh-agadir.ac.ma?p=37002"
     ],
     "fp_ouarzazate": [
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ijd0MFJaQnArdS8xWWtLTDRiYWpjVWc9PSIsInZhbHVlIjoiTk1vYXhldGxYaTcvamY5TFhzcE9Pdz09IiwibWFjIjoiN2M5ODZkMzcxODg0M2RiNGJhOTVjMWU0MzY5NGRiMGViNzRkMGY0MTExYWQ1MGNmNjQ3ZGRjMGFiYjg4ZGFmYyIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/files/Calendar.pdf",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ilo1eEkyOE5sV0V6ZWxpeGxmZmw4RUE9PSIsInZhbHVlIjoiYUJHQmFhSnliLzZVS2syYm9WN254Zz09IiwibWFjIjoiMzdhYTA5NjJlZTVmMWQxMjIyZGFjNDg1ZDc4MTI4ZDM1Njc4MDM5OGJlYjY4YTc4NTUwZjY1NDQ5MDk0NzMxOSIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ik4wMG5LNVZySGFMd1I2NkZ4bWJQN1E9PSIsInZhbHVlIjoibXRQUnhkeHBIdVVnaHl2L3FRajg1dz09IiwibWFjIjoiZDQxMWEwYmJmZGZmODg5NWMzYjZiZmE1MzBlMmFlYjc3MTNmZDI3NDEwMmIzY2UxMGQ0MGZkOTNhMDkyZTYzZCIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IkFXQTgvVXorYng2c3dTOEVEUjM4WkE9PSIsInZhbHVlIjoiTDhZY0ZNa29wdVRTdHdXazRvUFJKdz09IiwibWFjIjoiMzA5MDA3MzdiMjI1NjdiOWMzNjU3Njc3M2JlMTFiMTcwNjBiOWE3MGNhMThiYWFiZjY0YTI3MjBlMDBmZDBlMSIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IjFnNS9pY0IzdDh1OFBMeWNaRENMRUE9PSIsInZhbHVlIjoiSldqd3lhR1dXU2pweSszNGxCellTUT09IiwibWFjIjoiMTliY2NkNjllOGU0Y2JjODQzZDY0Njg3NTkxZDQ5YmYyYWI3MjM3ZWQwNzM1OGNhYjk4YTk0NGVhYTg5N2IwMiIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ijc5RWF0TjM4Y0J5bXZ0ZGFsWXlvYkE9PSIsInZhbHVlIjoiSHJNSmplTVk5Ujl4UGgyQWg0MlpUQT09IiwibWFjIjoiZTE2YTg0MWYwMzQ5MmY1NzVlYTY5NmEwNzQ2ZTVjZWM4Yzc2YjI1MjYwYTRlYjRiNTQ4ZDA5NTZkZTkxNzQxNCIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IjNGVFNaQmcwTEhjaWU1UWdlUjdVY1E9PSIsInZhbHVlIjoib3ZDOHArRnNkbnNOSFhRTGdiZEs4UT09IiwibWFjIjoiZjBkNWU5OWIyYzE3ODE4YjA5NjUzY2M4MDY5NDFlZTlmM2RmOWViZGI0OWU2ODBiMmE1MDM1NTY0Zjk2M2ZkMCIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InRSYWc3Q0JrUUhYSEdOTWRYaW5PR1E9PSIsInZhbHVlIjoiNXBNQ09hV3U3akFtSkgvY2tTcUhPQT09IiwibWFjIjoiZjNkZTFiNTkxOWMwZGM0ZDdkYWQ2YTY1ZmFmNzdiN2MxNTdjYWE4NGQzMzFlYjMyM2RlYTU0MjAxZTQ5NzgyNCIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/avis",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ik9Ud0FzanJKbEZpVU5SWXYrSnQycFE9PSIsInZhbHVlIjoiSkdsVnZxM0JyVnpRZkVTRlBhdkhZdz09IiwibWFjIjoiM2JmM2FhMjgyNWM0YTg5N2Q3MDJmYWY1Mjc0ZWU5MmU5Nzc5NTE4ZmRmYjA0MWYyMDcwNGE3YWFmNDIyOGFiNCIsInRhZyI6IiJ9",
@@ -2066,7 +2058,15 @@
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IjM4MUdtRldrRTkxL0pDeEgvbmlOV2c9PSIsInZhbHVlIjoiaVRTREYwVnFkUnVYOGV1bkZ0OWNNZz09IiwibWFjIjoiNGFmOGM4MjM1YjUxNjA1ZTZkYzNkZTliZDc1M2QxODIzMWZhMDdkMGU2YmNiNzFmOWUyYTMyYzE4OTZkNjA2YyIsInRhZyI6IiJ9",
         "https://fsao.uiz.ac.ma",
         "https://fllao.uiz.ac.ma",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImVtUUV3ZVpZVHQyK0VVZ1J0TlhIZFE9PSIsInZhbHVlIjoiWlg2SkV2RThQU3dXMHFrai8xNGRDQT09IiwibWFjIjoiOTFiN2M4MjIwNmJkYjc1NWRmY2JiOGE0ZWFhNTljODZiOTg2ZmRmODE4YTM2MTYxNWNlMjMwMzczNzhlNGVlYyIsInRhZyI6IiJ9"
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImVtUUV3ZVpZVHQyK0VVZ1J0TlhIZFE9PSIsInZhbHVlIjoiWlg2SkV2RThQU3dXMHFrai8xNGRDQT09IiwibWFjIjoiOTFiN2M4MjIwNmJkYjc1NWRmY2JiOGE0ZWFhNTljODZiOTg2ZmRmODE4YTM2MTYxNWNlMjMwMzczNzhlNGVlYyIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/GE26/login.php",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImMxTDRuam8wM0Vpb3RRUDJ1VzhmdGc9PSIsInZhbHVlIjoiaEU0bktFU2NWT1N0ZzhVRitwWWwrdz09IiwibWFjIjoiNDI5NTgxMDdkNmRmY2VkMzA4YTI5ODI5NmJhMjVkMDE2YThlMmU5ODZmN2RmMmYzNWY5MTQ3ZjQ3NjBiNTcxMSIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ilh1MWxuaitzWVpHMXRSZ2hKZjlpZFE9PSIsInZhbHVlIjoibkk4Mnc1YndUenZrKys1dC94U2JLQT09IiwibWFjIjoiZmVmNWVkN2M0YTdhZjEzZTA3MzllNWMxY2I2NTVmZTBhZWJmZjRkNDQzODQwNzI5MjI4MzQzYTU1ZWM3N2RjMCIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InJSb0VwdlpVc2lqOSszMEtPL1Vyb3c9PSIsInZhbHVlIjoiZGt5YThhWmt6cmFrZUxUZkVjTmd0dz09IiwibWFjIjoiYTdmNTc4ZDMwNTA0MzNmOTg0NzVmMWFhZWUyMmRlZmQ0YjdjMDE5NGI2NWE1YmY4MmEzMDA3YzllYWEzZmJiMCIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImJGSkFCWU0xVldZZTA0b29PRFBFZ1E9PSIsInZhbHVlIjoicGR1VWx5UVo2UXlSUGNRQnpBanlEdz09IiwibWFjIjoiMzNiNDM2Y2YwYTYzOGI1NDMxMTJmZTNlMmY3NmYwYzZhYjYzNzc3MmFiNzQ4MmZiY2ZlMDBiZWQ3MmI0ZWI1NSIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IjB3bG5uZW5rdEY4YzdGRTBuMGlDc1E9PSIsInZhbHVlIjoiTXl2OTEveXNOam90emVoM3J4cSt5dz09IiwibWFjIjoiYjE3YmExN2YzZjM3NjY3NzUyYjhiMWExZjk1ZTU1OGFlYTc3ZjA4MGE1OGUyNGQ1NjlmYzQwZjQ3Y2EwM2JiYyIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InVQMjE1TU5jQkRwcndWOUs4VGQwc0E9PSIsInZhbHVlIjoidlVFbHpGSmQ3YkRWbkpGSVpWQmZ4dz09IiwibWFjIjoiOGQ5OGIwNzc4YjAwZmIxYTQ3ZGJhMzRkMzI1MzE3NGMxYjk4MmYxOTk3ZDgyMzUxNjVmN2U5YjIwOTMxMDdhMSIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IitzZSt5b1ZhY3Z5cVZYRzRyWnVGL0E9PSIsInZhbHVlIjoidENRK09RbCt0U3Z6NEVWR3BKTEd4QT09IiwibWFjIjoiMjA1YjQ4N2UwZWY4ZmRjMjNmMGNjNzQxOWI0NjI3YmYyYjhhM2M1Y2Y2OTk0NTAyNzgyZDIxZWEwZDk2NzViYSIsInRhZyI6IiJ9"
     ],
     "fs_marrakech": [
         "https://www.uca.ma/fssm/fr",
@@ -2743,7 +2743,6 @@
         "https://www.aiac.ma/Ø¥Ø¹ÙØ§Ù Ø¹Ù ÙØªØ­ Ø¨Ø§Ø¨ Ø§ÙØªØ±Ø´ÙØ­ ÙØ´ØºÙ ÙÙØµØ¨ ÙØ¯ÙØ± Ø£ÙØ§Ø¯ÙÙÙØ© ÙØ­ÙØ¯ Ø§ÙØ³Ø§Ø¯Ø³ Ø§ÙØ¯ÙÙÙØ© ÙÙØ·ÙØ±Ø§Ù Ø§ÙÙØ¯ÙÙ.html"
     ],
     "ensmr_rabat": [
-        "https://www.ensmr.ac.ma",
         "https://www.enim.ac.ma",
         "https://www.enim.ac.ma/listes-des-admis-au-concours-dacces-en-1ere-et-la-2eme-annee-de-lensmr-pour-lannee-academique-2026-2027",
         "https://www.ensmr.ac.ma/category/actualites",
@@ -2792,7 +2791,8 @@
         "https://www.enim.ac.ma/%d8%a5%d8%b9%d9%84%d8%a7%d9%86-%d8%b9%d9%86-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8-%d8%b1%d8%a4%d8%b3%d8%a7%d8%a1-%d8%a7%d9%84%d8%b4%d8%b9%d8%a8-%d9%84%d9%84%d9%81%d8%aa%d8%b1%d8%a9-2026-2029",
         "https://www.enim.ac.ma/liste-des-candidats-retenus-pour-participer-au-concours-de-recrutement-dun-technicien-3eme-grade-specialite-genie-electrique",
         "https://www.enim.ac.ma/%d8%a5%d8%b9%d9%84%d8%a7%d9%86-%d8%b9%d9%86-%d9%81%d8%aa%d8%ad-%d8%a8%d8%a7%d8%a8-%d8%a7%d9%84%d8%aa%d8%b1%d8%b4%d9%8a%d8%ad-%d9%84%d8%b4%d8%ba%d9%84-%d9%85%d9%86%d8%b5%d8%a8-%d9%85%d8%af%d9%8a-2",
-        "https://www.enim.ac.ma/liste-des-candidats-retenus-en-cycle-doctoral-2026-2027-et-le-dossier-dinscription"
+        "https://www.enim.ac.ma/liste-des-candidats-retenus-en-cycle-doctoral-2026-2027-et-le-dossier-dinscription",
+        "https://www.enim.ac.ma/%d9%84%d8%a7%d8%a6%d8%ad%d8%a9-%d8%a7%d9%84%d9%85%d8%aa%d8%b1%d8%b4%d8%ad%d9%8a%d9%86-%d9%84%d9%84%d8%aa%d8%b1%d8%b4%d8%ad-%d9%84%d8%b4%d8%ba%d9%84-%d9%85%d9%86%d8%b5%d8%a8-%d8%b1%d8%a6%d9%8a%d8%b3"
     ],
     "enfi_sale": [
         "https://enfi.ac.ma/wp-content/uploads/2019/09/Brochure-ENFI-SALE-Arabe-min.pdf",
@@ -3642,8 +3642,6 @@
         "https://www.tawjih.info/ingenieur.php"
     ],
     "alwadifa_maroc": [
-        "https://www.alwadifa-maroc.com/offre/show/id/23923",
-        "https://www.alwadifa-maroc.com/offre/show/id/23927",
         "https://www.alwadifa-maroc.com/offre/show/id/23926",
         "https://www.alwadifa-maroc.com/actualite/show/id/2176",
         "https://www.alwadifa-maroc.com/offre/show/id/23932",
@@ -3691,7 +3689,9 @@
         "https://www.alwadifa-maroc.com/offre/show/id/24013",
         "https://www.alwadifa-maroc.com/offre/show/id/24012",
         "https://www.alwadifa-maroc.com/offre/show/id/24011",
-        "https://www.alwadifa-maroc.com/offre/show/id/24014"
+        "https://www.alwadifa-maroc.com/offre/show/id/24014",
+        "https://www.alwadifa-maroc.com/offre/show/id/24017",
+        "https://www.alwadifa-maroc.com/offre/show/id/24016"
     ],
     "emploi_public": [
         "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/186b7e52-ca1f-4a8c-a351-ec24ed3e2a72",
