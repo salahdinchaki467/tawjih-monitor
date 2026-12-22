@@ -190,8 +190,6 @@
         "https://ensat.ac.ma/Portail/avis-de-soutenance-doctorat-72"
     ],
     "ensa_kenitra": [
-        "https://ensa.uit.ac.ma/resultats-de-la-preselection-concours-passerelle-dacces-en-1%ca%b3%e1%b5%89-annee-du-cycle-dingenieur-annee-universitaire-2026-2027/",
-        "https://ensa.uit.ac.ma/avis-aux-etudiants-choix-des-filieres-du-cycle-dingenieur-pour-lannee-universitaire-2026-2027/",
         "https://ensa.uit.ac.ma/avis-des-soutenances-des-theses-de-doctorat-de-mme-samine-sara/",
         "https://ensa.uit.ac.ma/category/research/avisdesoutenance/",
         "https://ensa.uit.ac.ma/avis-des-soutenances-des-theses-de-doctorat-de-mme-reddad-hakima/",
@@ -239,7 +237,9 @@
         "https://ensa.uit.ac.ma/avis-de-soutenance-de-these-de-doctorat-de-mme-ait-omar-oumaima",
         "https://ensa.uit.ac.ma/avis-de-soutenance-de-these-de-doctorat-de-mr-lahlou-assel-thami",
         "https://ensa.uit.ac.ma/avis-de-soutenance-de-these-dhabilitation-universitaire-du-pr-allioui-hanane",
-        "https://ensa.uit.ac.ma/avis-de-soutenance-de-these-de-doctorat-de-mr-fannouch-aymen"
+        "https://ensa.uit.ac.ma/avis-de-soutenance-de-these-de-doctorat-de-mr-fannouch-aymen",
+        "https://ensa.uit.ac.ma/avis-de-soutenance-de-these-dhabilitation-universitaire-du-professeur-el-chaal-rachid",
+        "https://ensa.uit.ac.ma/avis-de-soutenance-de-these-de-doctorat-de-mr-bennouk-khalid"
     ],
     "ensa_fes": [],
     "encg_casablanca": [
@@ -1391,8 +1391,6 @@
         "https://enamarrakech.ac.ma/fiche.pdf"
     ],
     "ena_agadir": [
-        "https://enaagadir.ac.ma/wp-content/uploads/2026/02/APPEL-ENSA-TOULOUSE.pdf",
-        "https://enaagadir.ac.ma/wp-content/uploads/2026/02/CALL-UPV.pdf",
         "https://enaagadir.ac.ma/wp-content/uploads/2026/02/CALL-STAFF-UPV-1.pdf",
         "https://enaagadir.ac.ma/wp-content/uploads/2026/01/CALL-STAFF-UPV.pdf",
         "https://enaagadir.ac.ma/wp-content/uploads/2025/09/call-mobility-malaga.pdf",
@@ -1440,7 +1438,9 @@
         "https://enaagadir.ac.ma/wp-content/uploads/2024/01/2n.jpg",
         "https://enaagadir.ac.ma/presse",
         "https://enaagadir.ac.ma/wp-content/uploads/2024/01/1-6.jpg",
-        "https://enaagadir.ac.ma/2026/12/15/distinction-des-etudiants-de-lena-agadir-2%e1%b5%89-prix-concours-national-de-linnovation"
+        "https://enaagadir.ac.ma/2026/12/15/distinction-des-etudiants-de-lena-agadir-2%e1%b5%89-prix-concours-national-de-linnovation",
+        "https://enaagadir.ac.ma/wp-content/uploads/2024/01/thum.png",
+        "https://enaagadir.ac.ma/2026/12/22/participation-de-lena-agadir-a-la-20%e1%b5%89-edition-du-salon-international-du-batiment"
     ],
     "iav_hassan2": [
         "https://www.iav.ac.ma/fr/resultats-du-concours-dacces-lapesa-0 ",
@@ -2023,16 +2023,6 @@
         "https://www.flsh-agadir.ac.ma?p=37002"
     ],
     "fp_ouarzazate": [
-        "https://fpo.uiz.ac.ma/Avis-doctorat",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ik9pV2hqekpISlRBcmxXNmo0alZTOUE9PSIsInZhbHVlIjoicVJFUzIyTkRKMjVVMGVYcWpIdlc1dz09IiwibWFjIjoiMTJmMTQ5YjdhZDVkZmQ2MGUzMGZkYzg2NTBiMDhmMzA3NDQxZGRhMTc2MDFiMzVkNmI3NDU0ODM3YjI5MjM2ZSIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IkNpcmJ6ZGNLVmZpVnRqWVpZc1hzdmc9PSIsInZhbHVlIjoiM0dVRjMwcHRPZGtQNWpVaG5vUWM3QT09IiwibWFjIjoiM2M0ZDYzYjI3ODBiMjgwMTRiOGZlMmRhZWIxNDVmZmM1M2E3NWQyMDgyY2RlNThkN2NmZjE0NGE4MDhjYTJlNiIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImVMUFMzTnVDNlJua3AvbXZRV2Yxb2c9PSIsInZhbHVlIjoiT2dRaFlEWlkzcGZpRkhMNmJTZUtHQT09IiwibWFjIjoiYTI5ZDExZDQwMTU1Y2IyMmMzMTYxODBkMTJmZjBjNDM2YmE3NjgxYzg3NWU0Y2ZmNGEyOGM5MGM5YTA2YjFkMSIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ikc3dkRkUGtyU0o2ekxYNGhoTmh5WEE9PSIsInZhbHVlIjoiMGpCMU5mdGdwVkEvM2pQOCs1dG11QT09IiwibWFjIjoiMTVkMTZmZWY3NTFlOTg3OTI3ZDYwN2I5NzY3MTEzMjFmMDk0ZjhkMzg4NDIxNjdhOGRmOGVlMjQ3ZTEzNzE1MSIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InY3am03dTNYTHhCSzBSUVMySWM0Nnc9PSIsInZhbHVlIjoiNks0RFBRbXZrUXdMeExlZVgwVWtZdz09IiwibWFjIjoiNDViOGRkNjM4MmY1NmFiMjJlZTRiNDViYTJiYzM5YWZhMjQ4OWIzNjFmN2NjYmE1NzIzNzg1NzAzNzY1YWE0ZCIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Im00Tk5jM29sU0wwa0RneldsTUhhUEE9PSIsInZhbHVlIjoielBaengzUXhPejBsTDVjKzdyMHFEdz09IiwibWFjIjoiZWQ3NjcxZWVkNDcyYzFjNzkxZjVmNTM2M2Y5Njg5M2I4ZDY3NGY2MWJjNDIyZTUwYjgyNTZkMWQ1MzE2NjZjYSIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IldUcVBlbXl5REZlaFc0YWc1akNncXc9PSIsInZhbHVlIjoiOFRyU1d3TkhnMkkxVWdUTHlMV1BYdz09IiwibWFjIjoiOTNmNWM3MWNhOGZhZDU3Mjc5NDE3ZjM4MTc1Mjg1NTIzZmI5MmNiYzBlMjc2OTM4NDdlMjg5YmE5YzllMTAzZSIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImNmSTlyT3R2L2VUUzZxdzA4Q2dpanc9PSIsInZhbHVlIjoiNWV0MDdKbTlpSlFnV0NxV1NTaVBTZz09IiwibWFjIjoiZjdlZjUxZjRhM2ZjYjRkMWNhNDlmNmY3NWY2N2I1ODM2NTg4ZWIxYWE3YjdmZDJjODdiN2JmZmZiY2ZlYjhmMiIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IkI0WW1lcXMxUW5rTnlzRjhSaWxiWnc9PSIsInZhbHVlIjoiU0MwVmp6bGJEVFo4M0dDTVgrZC9JQT09IiwibWFjIjoiNTM3ZGI4M2ZlZjNhYjNhM2EzNDliY2U4MzI2ZDMxZDJjODcyYWU0ZmI4YmFmOGU2MTUzODhkYjM4NDFlZTk0YiIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/GE26/login.php",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ikw1dkhVczV6UHRtWjY0VCtZNldlMkE9PSIsInZhbHVlIjoiK2NyTEFYYlVIMDd6WWFHT3hZeFFaUT09IiwibWFjIjoiMTUzNDk4MWQyN2E2MDZhMWZhMGI2NWFhMmMyM2ZkMmI0MWNjNTA5YzcyMGFjOTNhNmUwNGU2YzhlYzQ0MDg5OSIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ikl5Rm8zNlZrMGV3cXA0bnNsSDlBUWc9PSIsInZhbHVlIjoiaEM3ZHA3d2hBTjVjRkdqbXZVSjJOUT09IiwibWFjIjoiNjQyODU0ZGZiYjI2MjNkZWNmM2ExNjZkOTRlYmQ4ZjAzYjQ4YzQxYWZjNzgwMmU0ZjE2OGY0MzlkYWRiZDljMSIsInRhZyI6IiJ9",
@@ -2072,7 +2062,17 @@
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IjVqaVllY3VUcElxUCtLdEZmcGxiQXc9PSIsInZhbHVlIjoiN1VJMmFHcGxIOWZneW02WGhOaEIvZz09IiwibWFjIjoiY2FiYmZlNzAzZjhkZjIwNTJiNWQ1M2NlZjU3MzU3Y2EzYThlOWY2ODBlNzBmZmI3NDgzZDczNjU2NWMzZTJhOSIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IjRpRUExdGhoZDNrTFNsQVRnNFJmR1E9PSIsInZhbHVlIjoiU21oTi9Ma0QrL2VNU2NIZS90R3dVQT09IiwibWFjIjoiNWEwYzZjYmQ2MzJhNjhiNTA5ODM2M2RkMDk3YWMwMjVjY2U0OTczZGMwZTNkY2U3OGYxNGRhZGE4MWM4OWM1NyIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ii9nNDV6R3NKSkhZOGg4SUFyM1lxS3c9PSIsInZhbHVlIjoiQWRKNUFmSzNITVEzL3ZoTnd3YVJtQT09IiwibWFjIjoiMjc1Mjg1MTY0N2FlNjgyMWI2NzcyNDQxZmJkNDEyMzhmYzRkM2M3YjgwYzdhMzFhN2NiMjU2NDhlOGI4ZjMxMyIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImROdWJVN2NnKzVnVG5Ic2lkUlRMeGc9PSIsInZhbHVlIjoiTFR0Q2YxK09OMTc0b1JBbkovbUw4dz09IiwibWFjIjoiMTM0ZDZkMWJlMGU1Yzc1ZDY4NmU1ZDMwOThjYTlhYWY4OGM0YzIwODFkMTYzMTJmYzI4MDkyOGE3YzQ5ODIzOCIsInRhZyI6IiJ9"
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImROdWJVN2NnKzVnVG5Ic2lkUlRMeGc9PSIsInZhbHVlIjoiTFR0Q2YxK09OMTc0b1JBbkovbUw4dz09IiwibWFjIjoiMTM0ZDZkMWJlMGU1Yzc1ZDY4NmU1ZDMwOThjYTlhYWY4OGM0YzIwODFkMTYzMTJmYzI4MDkyOGE3YzQ5ODIzOCIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/files/cadre-tpA.pdf",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Impna0dMVkJ3aHZLdGtxNi9WSUdEZUE9PSIsInZhbHVlIjoiZTdhQ0hYdzBoWFppakhvbmptRmhTQT09IiwibWFjIjoiMDJkOWJiZWU2NmE3ODU5OGIzZWM0ZWU1ZjIyYTVkOTMzNzM0YzJkZTRmOWU3ZTc3M2VjM2VlOGNmYjE0YmNkYyIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IllUY25OaWRVS1lOMVR1eDlTbTg3aEE9PSIsInZhbHVlIjoiOTYzR2JYayt1SnV3YkVSNVIvUkxwdz09IiwibWFjIjoiODFkMzQwODEyM2Y5NjQzYjVhMmM1ZWFjNzllZjEzN2VkMGI0ZTAyNmI3NzY4MDU2ZDJiNmRkODJiZDRkODY2OCIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlRST0g5Ty92QnJQWndYbVdDTDdDU1E9PSIsInZhbHVlIjoiTzdsaFRZT0huQjNoQVJCUE92d3RyQT09IiwibWFjIjoiNzU4YzU0MGU2YzUzMTQ1MWZhMDc3ZjI0NDUzODhlOWNmNjlhMGQ2NDhjZGRhMDNlMTVmZGVlMjE1ZGU1NjE1YyIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImdsOGpjZ0thMkJTYjFtalo5Yk00bmc9PSIsInZhbHVlIjoiLytUdGlyZ29zU3FYV1ZQdXFpdGRydz09IiwibWFjIjoiODNmZGVlM2E0ODI5MDQyY2ZiMWNmYzMwZGUzYzU1NDJkNjJmYWVhZTkyOTVmY2FlM2MzMjg1YzFhYTUxMTlhMyIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IjNqR2xHN0J1bzZad25XQmFtQlRRR2c9PSIsInZhbHVlIjoiN2xCQ2tka1kzelVsbDd5V2MrSnpjUT09IiwibWFjIjoiOWM1NWNlMTEyYjNkNzU2ZGFmZDI2MjJhZWI5NWNkOGI4NTdlMjY1NjJiMWE5OGU2YjcwNWU1NGZkMmNiYmJmNSIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImpXNHZzdGxvYUZVT1lCK1d6VXc3THc9PSIsInZhbHVlIjoiNVZzeU9iNk1OSTgwaS9KelFhRFpzdz09IiwibWFjIjoiZTcyZjI2MmI2YmQzODc3MjRiOWU5ODg0MDcwNDJlNDEwMGU3NTIzNzA4OGNlY2I2Yjg5ZDFmMDg2MWUxZGRjZSIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InVjbkNBYUVNekkxQTV2RXVidGh6Z2c9PSIsInZhbHVlIjoiUnNydDBMeWhuaFZpZXdibTZ2ekREdz09IiwibWFjIjoiNDBkNDRkOTUzMTFiODVhNGZjMzQwMzc4YTY2NGQwYTkzZjQzYTUxZDUxY2FiZjdmNzIxMzQyZmJjOGQxMmUwNyIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlVTNUdvM1JMNEVYemdGblhrbG9LREE9PSIsInZhbHVlIjoiSE5IT0NSVlFVL3BRN0tFWFBUbjRZdz09IiwibWFjIjoiYzQ1ZGQyY2Y2YTQ2YWMxYzZkZGUxOTI4ZmY1OTZjNjI0MTU2ZWFhMTJlNzU2NmQxM2JkZTEzM2U4M2NlY2QxNSIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Im5RUWpaa2RDWFd5ZU5JOWtEOHZHcmc9PSIsInZhbHVlIjoiR3Y3Ulh0RmQvSzdNZXFRNm5MdThnQT09IiwibWFjIjoiZjJjOTQ2ZDRmMmFkNjNlNmVmNDEzZGZiMjY0MTMwMjMwNjI1NGZjOTU0YWVkYjQ1NGQwMzM3M2Q5N2EzMDgzZCIsInRhZyI6IiJ9"
     ],
     "fs_marrakech": [
         "https://www.uca.ma/fssm/fr",
@@ -2983,7 +2983,6 @@
         "https://www.univh2c.ma/fr/actualite/bourses-erasmus-universite-de-rouen-en-france"
     ],
     "univ_cadi_ayyad": [
-        "https://www.uca.ma/fr/events/appel-a-communication-congres-international-sur-lattractivite-et-la-communication-territoriales-ciact-27",
         "https://www.uca.ma/fr/news/luniversite-cadi-ayyad-co-organise-le-premier-sommet-academique-arabophone-de-leau-du-2-au-4-novembre-2026-a-marrakech",
         "https://www.uca.ma/fr/news/luniversite-cadi-ayyad-celebre-le-premier-anniversaire-de-la-fete-de-lunite",
         "https://www.uca.ma/fr/news/luniversite-cadi-ayyad-ouvre-le-debat-sur-six-decennies-darts-plastiques-au-maroc",
@@ -3032,7 +3031,8 @@
         "https://www.uca.ma/fr/news/uca-innoving-lexperience-immersive-de-linnovation-pour-les-futurs-ingenieurs",
         "https://www.uca.ma/fr/distinctions/luniversite-cadi-ayyad-a-lhonneur-pr-loubna-el-fels-nommee-coordonnatrice-du-reseau-international-reuse4africa",
         "https://www.uca.ma/fr/news/reunion-de-coordination-du-comite-de-suivi-de-la-mise-en-oeuvre-de-la-strategie-de-formation-de-luniversite-cadi-ayyad-2",
-        "https://www.uca.ma/fr/news/luniversite-cadi-ayyad-et-luniversite-internationale-de-rabat-renforcent-leur-partenariat"
+        "https://www.uca.ma/fr/news/luniversite-cadi-ayyad-et-luniversite-internationale-de-rabat-renforcent-leur-partenariat",
+        "https://www.uca.ma/fr/news/luniversite-cadi-ayyad-sengage-dans-un-partenariat-strategique-pour-promouvoir-linnovation-educative"
     ],
     "univ_ucd": [
         "https://www.youtube.com/channel/UCNTbX8mEanI3hb-IfKbx_6w",
