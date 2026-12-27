@@ -398,7 +398,8 @@
         "http://www.fstm.ac.ma/vie_estudiantine/activites/sang12_2026/sang12_2026.php",
         "http://www.fstm.ac.ma/recherche/events/2026/OPTIMG26/OPTIMG26.php",
         "http://www.fstm.ac.ma/recherche/events/2026/IAenAction/IAenAction.php",
-        "http://www.fstm.ac.ma/recherche/events/2026/LMCSA2624/LMCSA2624.php"
+        "http://www.fstm.ac.ma/recherche/events/2026/LMCSA2624/LMCSA2624.php",
+        "http://www.fstm.ac.ma/images/slide/professeurs_emerites_2026.jpg"
     ],
     "fst_settat": [
         "https://www.fsts.ac.ma/actualites/resultats-de-la-preselection-concours-de-recrutement-dun-professeur-a-la-faculte-des-sciences-et-techniques-de-settat",
@@ -2029,16 +2030,6 @@
         "https://www.flsh-agadir.ac.ma?p=37002"
     ],
     "fp_ouarzazate": [
-        "http://fpo.uiz.ac.ma",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlpPWEFHbWRsQlNzOHl2QXNZRTYyR2c9PSIsInZhbHVlIjoiNUI0SldBWEpzZkFiVmI2cWtyZnk3dz09IiwibWFjIjoiZGNiOTc0MzQ3NzIzYjJlY2YzMDNkZmQwZTBmMGEwOTY2MzlhZWJiNzY2NzNkNTI2ZmNlNmY5MWQyOTA0MGI5YSIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InZ1TVREUVp2Nzl4eWRRWFVxZXNRZkE9PSIsInZhbHVlIjoiOTNSMWxWTFRwMzJiS3RlVHJNbkhPZz09IiwibWFjIjoiMzA1ZTdlYzY4MTFmZGJjYWM5OGI4YTU1MmU5NDljMWY3MGVkZDMxMDgzMzU2YWNmYzEwY2M3OTU4N2FmN2QxNyIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ik9OWjl6VUZSMjF0aDVBWjJpKzI5Qmc9PSIsInZhbHVlIjoiVTdKbS9QTXE1RGRjR1lscmNZUS9VUT09IiwibWFjIjoiNWRlNjkyODQwNWVhNDE0MTVlMWJjNzVlOGRlMGMxOWZmOWIwNzE4YjVkZmZjZDkzMTQ0MTQwNjIyMWZjMTYyOSIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InJhWTVlYU1RcjFFZjdMSGVsUXNNRXc9PSIsInZhbHVlIjoib01wejBtTUVSN1lTRjBSdWFIT1laUT09IiwibWFjIjoiYzJhMmRhNGRlM2NlNmEwZGU4NGQzNjEyNTQ1ODdmZGUxY2ZkOTQwZTJhZDdjZDY1NDk0OWIzYWYxNWNlOGNkZiIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Im03WWQ4TkhETmp4WE1vcmJ3WGVGR0E9PSIsInZhbHVlIjoiUWtDSjFZSjhRTDkrQU9VWksxbE4wUT09IiwibWFjIjoiYTZmZDhkYjI3NmMwNGM3M2U4ZmJiNmYwY2VhMDg0YzY0ZjU1NjAyMGZkYTYxN2NmOTA5MDE3Y2M0MTFmYjJlNCIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlowT0VRNGFCdDlFbkVmbW00R2dyN3c9PSIsInZhbHVlIjoiOWNVV2FJeXdyZnVDTlZDNHdLbW5iZz09IiwibWFjIjoiYTgzZjk2OGI1ZTM2ZDgyMmUzODM4NzM3MDJlZjVkNDkyZmJiMGIzYmRjNTY3ZWMyNDkxOTY4MmZmMDg2MjI3YSIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlAzN00vb2VaZDM0akx0ZS9mUWxXNWc9PSIsInZhbHVlIjoiS3ltRU04RVdvQ1F1VTZSMGtlck45UT09IiwibWFjIjoiZGYyZDg5Y2MxMGYyNTljNmM2NjM2NmFjYmFiMzAxODQ1NWVlNWEwODU0NWY2MjkzZTgyODkyNTc5YmMzOTIyNiIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImdtZTJLbm1SdTU3VkMzWmY0Z08rcVE9PSIsInZhbHVlIjoiM1BBNjFFZWg0M0F5K2k1U2c2bnk0UT09IiwibWFjIjoiY2VmMTljYzZlNGM5Njg1YzA1YjNkOGVlZWYxY2VjZGFiMmQzNGRhMjY2N2FhYzhjZjgxM2UwZWYwYmY3ZTQxZCIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InNndlNWa1UwMGRxa1hnY3o5UlZpYVE9PSIsInZhbHVlIjoibWZjQjQ3SDJHOVB5ZkRSYTNROXVZdz09IiwibWFjIjoiYmEzYzNhNWJjMzYyOWI4NTEwMjBiMzVkYzk4MzNhYzVlN2NmYjk4NjlhM2IxYmQ0YTAzNTE4Yzk5MjM5MWM0NCIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/files/cadre-tpA.pdf",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Ik9Zeis5cy9aTGtYcDlQT3VqbFJkS2c9PSIsInZhbHVlIjoiejNSb3MrZDlvMkR0bDM3Z2E1emxQdz09IiwibWFjIjoiYzJhZjM4OGIwNjg0M2FhZDUxNTUwZjlkMTJiMTA3YzM0OTcxOWI5NjVhMTg5NThhZWYwZmFjODNmMjMyZjRjNiIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6InllMVBJRURKVjdtNmo4cnVyN2s1UUE9PSIsInZhbHVlIjoiR3E1RnhtZFV2MGoyZ1JzQkluc3FJZz09IiwibWFjIjoiNDcyNWQ5YjcwOTZhMWQ3OTgyNjU3YjhmNjhmZjAwYmNkNDNhYTI0M2ZiY2RkYTMzMjZjYWIwODU3MjYwMDBlZSIsInRhZyI6IiJ9",
@@ -2078,7 +2069,17 @@
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6ImM1THVoWHpXbUd3dktGZWpOcmN5T0E9PSIsInZhbHVlIjoiaFJTck85VU5LNllMQy9OUzZ3RlM5UT09IiwibWFjIjoiNTkyNzg4MjA5MTM2ZGQ3ODc3Nzk2N2FiNTEyYmY2MmVkMzkzN2E0MTlhMGQ4NjM5ODEzZWMxNmNmNWFlYTBjMyIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IjRGaGZuQ3krZVhvQmtTVVREaWJQV3c9PSIsInZhbHVlIjoiUjF6K09yWHVhM2UrdHhiOVd2YS9FQT09IiwibWFjIjoiMDk4ZGRmNTI0ZTgzYzFkMWNmZjIzMGQyOTM0Nzk4YWRmZGIyYjIyYTVkOGM4NWY1YjUwMmQ2ODQxNzQzNTNiNiIsInRhZyI6IiJ9",
         "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IjBOTDkxWkxMc3NMeUtyK3pvY0o4VXc9PSIsInZhbHVlIjoiSENNajJnTHJQbk4vZjRUN3JUR29GUT09IiwibWFjIjoiNDAzMWViNDM1ZjA1YTkwZDQzMDEwMGE5MTUzNzFkOWRjMTQyMDNkZTZkMDhiODA4ODk5OTJmN2M0YzFjYWQ1MCIsInRhZyI6IiJ9",
-        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlpCaWxVbUdjNlZ4ZGdObndWTGpLVFE9PSIsInZhbHVlIjoibW9TVFQ5NEgwQWNXN2gwUis4OWJ6UT09IiwibWFjIjoiYjhlNTEzY2QyMDczNDRhMzU0ZjVhY2FjODA2ODZkOGMyMjIxODRjZDhlZTgzY2Q4NWUxMjQ3NDBiNjRlNmI2ZiIsInRhZyI6IiJ9"
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlpCaWxVbUdjNlZ4ZGdObndWTGpLVFE9PSIsInZhbHVlIjoibW9TVFQ5NEgwQWNXN2gwUis4OWJ6UT09IiwibWFjIjoiYjhlNTEzY2QyMDczNDRhMzU0ZjVhY2FjODA2ODZkOGMyMjIxODRjZDhlZTgzY2Q4NWUxMjQ3NDBiNjRlNmI2ZiIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IldFdlY0V1FwaFloNENSc2xFQmFZQ0E9PSIsInZhbHVlIjoiK3p3blNlM0N5QkZZZVJJMm5YMXp5UT09IiwibWFjIjoiOTEyMDNmYWU4OGU3OTIwZGUzNGE5NmUzOThlM2FmYmMyMDk4MGE4ODU2OTU3MDg3NDFjMDJhMGRmMDBkMzY3YiIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6Im56R0tzaXIwR0JKMDVxOFNoKzRvdkE9PSIsInZhbHVlIjoiOGpVT1BuSzYxNUpCRm5uWkhPMXV5UT09IiwibWFjIjoiZjhjM2I4M2MwMWM5M2ZjY2E0ODcxODlhZjQ5OTEzNjZhOGI4YTAwZjFhNjQ5M2ZjYzkxNDRhODFhNGQ5YjM3ZCIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IkJDcU5QL1JRU1NKWUlKR0FLelRiNkE9PSIsInZhbHVlIjoiNFVtalJ6SUg5QzRmYk1QWGVMSklXQT09IiwibWFjIjoiZWE3OTJhZTM0ZTVjYzA2MWZjZGJkMjk5MzlhN2I4NDI1MmI1MzRhM2ZmNTg5ZDQ0ODQ2NDI3M2JkMzY0ODk3YyIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IjY3MGd4dWhkS3FRa2FFZlNadU4wN0E9PSIsInZhbHVlIjoiR3FCN0wvMEp3TncxbEtmZGlXdnFydz09IiwibWFjIjoiNTc2MDNjNTZkZDFlNWFmOGM1Y2MyN2RhZmExNjI5OGI5NzI2YjNjYTk5ZWY3YjhkNjZlMzJhMTA1ODNiYzBlNSIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IkRBWFVLSWJ3WXk4WFpYejczZXJGNmc9PSIsInZhbHVlIjoiSDNQL0lWNXNDVGxkUWZkM01pczJTZz09IiwibWFjIjoiZTY1NjliYzgyMzQ5YjRhMGNhOTMyZDM0YjRlMDhhYTQwMGViZmZlOGEwOGRiNzgzNGVhZjE1NWRlOGMxNWQ0NSIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlZ1SERQMFl2N1FuRWRVVytCZEtybFE9PSIsInZhbHVlIjoicTVzVUQ2U3lmMXc3ZFJQQTdyZ0NRdz09IiwibWFjIjoiMTFhZjA5YTdlODI3MTVkMDU2MjBmMWZkMGM0ZjFkOTE2NDc4NTJiZjcyYjE4YmZmMjYyMjUwMGE5YjRiNjQxMCIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlpYVkVKa0lSaGZsQmQxMUFuWmhnSnc9PSIsInZhbHVlIjoiK2YzKytxWmY3WElCd3RpZEJGdklDZz09IiwibWFjIjoiOGRkMzdjZDcxODI0YmY1ZmY2NmNlMjQ4MmYyYmI2Yjk1NjY1ZDdhNTNmNDRhYzMzMzMxZjA3MjJkNDBkNDYzOSIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IndqVkIrMFFLN3pqbmpNRGVCRm44UlE9PSIsInZhbHVlIjoieUhtNVVlSzFTakhpUk9Mb0hxSHMrdz09IiwibWFjIjoiOTU3MWI3ZTc1OWExM2E2YTczNjgxNDlhYzdlMGE3ZjZlYTAxZjUzNjZjZjgyZTZjZmNkYTc0YjAyMzY4MzE5YyIsInRhZyI6IiJ9",
+        "https://fpo.uiz.ac.ma/avis-aux-etudiants/eyJpdiI6IlM0ZmNCMEMxTGNsenp5R3VyaEVZV2c9PSIsInZhbHVlIjoieTUvZmFNaVhmMFBUNzZhd3F4am16QT09IiwibWFjIjoiYzk2ZDJhZDIyZGRjZmY0ZjU5Y2E3ZmUwNzM5YzFlMDVlZDU4ZTY0NWExNTYwNWI1Nzg4NDhhZTA3MGM3OTIyZCIsInRhZyI6IiJ9"
     ],
     "fs_marrakech": [
         "https://www.uca.ma/fssm/fr",
